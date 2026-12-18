@@ -1,0 +1,1449 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Земельний юрист і юридичний супровід будівництва в Києві | LandPoint Legal</title>
+<meta name="description" content="Перевірка земельної ділянки перед купівлею, дозвіл на будівництво, зміна цільового призначення, земельні спори та due diligence нерухомості. Київ і вся Україна.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="LandPoint Legal: юридичний супровід землі, будівництва та інвестицій">
+<meta property="og:description" content="Перевірка ділянки, дозволи на будівництво, земельні спори та due diligence нерухомості в Києві та по всій Україні.">
+<meta property="og:image" content="images/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23f2efe8%27/%3E%3Ctext x=%2716%27 y=%2721%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2713%27 text-anchor=%27middle%27 fill=%27%23171513%27%3ELP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LegalService", "name": "LandPoint Legal", "description": "Юридичний супровід землі, будівництва та інвестиційних проєктів в Україні.", "areaServed": ["Київ", "Київська область", "Україна"], "address": {"@type": "PostalAddress", "addressLocality": "Київ", "addressCountry": "UA"}, "knowsLanguage": ["uk", "en"], "image": "images/hero.jpg", "knowsAbout": ["Земельне право", "Будівельне право", "Нерухомість", "Due diligence", "Зміна цільового призначення землі", "Дозвіл на будівництво", "Земельні спори", "Екологічне право"]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Як перевірити земельну ділянку перед купівлею?", "acceptedAnswer": {"@type": "Answer", "text": "Перевіряємо історію прав, обтяження, судові спори та містобудівні обмеження. Для старту достатньо кадастрового номера або адреси."}}, {"@type": "Question", "name": "Що можна побудувати на моїй ділянці?", "acceptedAnswer": {"@type": "Answer", "text": "Зіставляємо задум із цільовим призначенням, МУО та обмеженнями й кажемо, що реально погодити."}}, {"@type": "Question", "name": "Як змінити цільове призначення землі?", "acceptedAnswer": {"@type": "Answer", "text": "Готуємо документи та проєкт землеустрою, супроводжуємо рішення ради й державну реєстрацію."}}, {"@type": "Question", "name": "Що робити, якщо будівництво зупинилося?", "acceptedAnswer": {"@type": "Answer", "text": "Встановлюємо причину зупинки та даємо покроковий план відновлення робіт."}}, {"@type": "Question", "name": "Чи працюєте з іноземними інвесторами?", "acceptedAnswer": {"@type": "Answer", "text": "Так, англійською. Перевіряємо актив і пояснюємо, як оформити угоду та запустити проєкт в Україні."}}, {"@type": "Question", "name": "Скільки коштують юридичні послуги?", "acceptedAnswer": {"@type": "Answer", "text": "Вартість погоджуємо до початку роботи: погодинно, за етап або комбіновано."}}]}]</script>
+<style>
+  :root{
+    --bg:#272626; --bg-2:#1f1e1d; --bg-3:#171513; --bg-4:#211e1b; --bg-hero:#0e0d0c;
+  --ink:#f5f2eb; --ink-2:#ddd7cc; --ink-3:#b3ab9f; --ink-4:#968f84;
+  --line:#f2efe826; --line-2:#f2efe838; --line-3:#f2efe85c;
+  --accent:#ff544f; --accent-2:#ff7a73; --accent-3:#c93a35; --accent-tint:#ff544f1f; --accent-cell:#3a2321; --accent-text:#ff8a83;
+  --green:#86c4a0; --field:#1b1917;
+    --serif:'Cormorant Garamond', 'Times New Roman', serif;
+    --sans:'Onest', system-ui, sans-serif;
+    --frame:1400px;
+    --pad:clamp(20px, 4vw, 56px);
+    --sec:clamp(72px, 9vw, 120px);
+    --spring:cubic-bezier(.22,1.2,.36,1);
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  html{scroll-behavior:smooth; scroll-padding-top:84px; overflow-x:clip}
+  body{background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale}
+  ::selection{background:var(--accent); color:var(--bg-3)}
+  img{display:block; max-width:100%}
+
+  /* grain */
+  .grain{position:fixed; inset:0; z-index:100; pointer-events:none; opacity:.025; background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); mix-blend-mode:overlay}
+
+  /* layout */
+  .frame{max-width:var(--frame); margin-inline:auto; position:relative}
+  @media (min-width:1024px){ .frame{border-inline:1px solid var(--line)} }
+  .sec{border-top:1px solid var(--line)}
+  .in{padding-inline:var(--pad)}
+
+  /* type */
+  .serif{font-family:var(--serif); font-weight:500}
+  .t-hero, .t-2, .t-3, .stat-n, .pr-title, .cta-t, .ugp-n, .cmp .me-h, .wordmark{font-variant-numeric:lining-nums; font-feature-settings:'lnum' 1}
+  .t-hero{font-family:var(--serif); font-weight:500; font-size:clamp(36px, 5vw, 74px); line-height:1.04; letter-spacing:-0.015em}
+  .t-2{font-family:var(--serif); font-weight:500; font-size:clamp(36px, 4.2vw, 60px); line-height:1.06; letter-spacing:-0.015em}
+  .t-3{font-family:var(--serif); font-weight:500; font-size:clamp(28px, 2.6vw, 38px); line-height:1.12; letter-spacing:-0.01em}
+  em, .it{font-style:italic; font-weight:500}
+  h1{text-wrap:balance}
+  h2, h3, h4, p, li, summary, figcaption, td, dd, .task-t, .cta-t{text-wrap:pretty}
+  .eyebrow{font-size:16px; font-weight:600; color:var(--accent-text); line-height:1.4}
+  .label{font-size:16px; font-weight:600; color:var(--ink-3); line-height:1.4}
+  .lead{font-size:clamp(18px, 1.35vw, 21px); color:var(--ink-2); line-height:1.65; font-weight:400}
+  .body{font-size:18px; color:var(--ink-2); line-height:1.7; font-weight:400}
+  .muted{color:var(--ink-3)}
+
+  /* buttons */
+  .btn{display:inline-flex; align-items:center; gap:12px; height:56px; padding:0 28px; font-size:17px; font-weight:600; line-height:1; white-space:nowrap; cursor:pointer; position:relative; isolation:isolate; transition:transform .5s var(--spring), opacity .3s var(--ease)}
+  .btn .arr{transition:transform .5s var(--spring)}
+  .btn:hover .arr{transform:translateX(4px)}
+  .btn:active{transform:scale(.97)}
+  .btn:focus-visible, .lnk:focus-visible, .tab:focus-visible, .nav a:focus-visible, .task:focus-visible, summary:focus-visible, .ico:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+  .btn-cream{background:var(--ink); color:var(--bg-3);}
+  .btn-cream::after{content:""; position:absolute; inset:0; z-index:-1; background:#fff; opacity:0; transition:opacity .3s var(--ease)}
+  .btn-cream:hover::after{opacity:1}
+  .btn-line{color:var(--ink); border:1.5px solid #f2efe899}
+  .btn-line::after{content:""; position:absolute; inset:0; z-index:-1; background:var(--ink); opacity:0; transition:opacity .3s var(--ease)}
+  .btn-line:hover::after{opacity:.06}
+  .btn-ghost{padding:0; height:auto; color:var(--ink)}
+  .btn-ghost:hover{opacity:.8}
+  .lnk{display:inline-flex; align-items:center; gap:10px; color:var(--ink); font-size:17px; font-weight:600; text-decoration:underline; text-decoration-color:var(--line-3); text-underline-offset:6px; text-decoration-thickness:1px; min-height:44px; position:relative; transition:opacity .3s var(--ease)}
+  .lnk .arr{transition:transform .5s var(--spring)}
+  .lnk:hover .arr{transform:translateX(4px)}
+  .lnk:active{opacity:.6}
+  .arr{width:14px; height:14px; flex:none}
+
+  /* reveal */
+  [data-reveal]{opacity:0; transform:translateY(28px); transition:opacity 1s var(--ease), transform 1.1s var(--ease)}
+  [data-reveal].is-in{opacity:1; transform:none}
+  @media (prefers-reduced-motion:reduce){ [data-reveal]{opacity:1; transform:none} *{animation:none!important; transition:none!important} }
+
+  /* header */
+  .hdr{position:fixed; top:0; left:0; right:0; z-index:50; height:84px; background:#1c191799; backdrop-filter:blur(18px) saturate(1.2); -webkit-backdrop-filter:blur(18px) saturate(1.2); border-bottom:1px solid var(--line); transition:transform .6s var(--ease)}
+  .hdr.is-hidden{transform:translateY(-100%)}
+  .hdr .frame{height:100%; display:flex; align-items:center; justify-content:space-between; padding-inline:var(--pad)}
+  .logo{display:flex; align-items:center; gap:12px}
+  .logo-mark{width:36px; height:36px; background:var(--ink); color:var(--bg-3); display:grid; place-items:center; font-weight:600; font-size:14px; letter-spacing:.02em}
+  .logo-name{font-size:15px; line-height:1.15; font-weight:500}
+  .logo-sub{font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-3); line-height:1.3}
+  .nav{display:none; gap:28px}
+  .nav a{font-size:17px; color:var(--ink-2); transition:opacity .3s var(--ease); position:relative}
+  .nav a::after{content:""; position:absolute; left:0; right:0; bottom:-6px; height:1px; background:var(--accent); transform:scaleX(0); transform-origin:left; transition:transform .5s var(--ease)}
+  .nav a:hover{color:var(--ink)}
+  .nav a:hover::after, .nav a.is-active::after{transform:scaleX(1)}
+  .nav a.is-active{color:var(--ink)}
+  .nav a:active{opacity:.6}
+  @media (min-width:1100px){ .nav{display:flex} }
+  .burger{width:44px; height:44px; display:grid; place-items:center; border:1px solid var(--line-2)}
+  .burger span{display:block; width:18px; height:1px; background:var(--ink); transition:transform .5s var(--spring), opacity .3s}
+  .burger span+span{margin-top:6px}
+  .burger[aria-expanded="true"] span:first-child{transform:translateY(3.5px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+  .burger:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+  .burger:active{transform:scale(.95)}
+  @media (min-width:1100px){ .burger{display:none} }
+  .mnav{position:fixed; inset:84px 0 0 0; z-index:49; background:var(--bg-hero); padding:32px 24px; display:flex; flex-direction:column; gap:6px; opacity:0; transform:translateY(-12px); pointer-events:none; transition:opacity .4s var(--ease), transform .6s var(--ease)}
+  .mnav.is-open{opacity:1; transform:none; pointer-events:auto}
+  .mnav a.m{font-family:var(--sans); font-weight:400; font-size:26px; line-height:1.4; letter-spacing:-0.01em; color:var(--ink); border-bottom:1px solid var(--line); padding:10px 0}
+  .mnav a.m:active{opacity:.6}
+
+  /* hero */
+  .hero{position:relative; min-height:100svh; background:var(--bg-hero); overflow:hidden}
+  .hero-img{position:absolute; inset:0}
+  .hero-img img{width:100%; height:100%; object-fit:cover; object-position:70% 50%; transform:scale(1.06); animation:heroZoom 2.4s var(--ease) forwards}
+  @keyframes heroZoom{to{transform:scale(1)}}
+  .hero-img::before{content:""; position:absolute; inset:0; z-index:1; background:#34201e; mix-blend-mode:multiply; opacity:.45}
+  .hero-img::after{content:""; position:absolute; inset:0; z-index:2; background:
+      radial-gradient(75% 95% at 0% 60%, #0e0d0cf2 0%, #0e0d0cc7 50%, transparent 80%),
+      radial-gradient(60% 50% at 80% 110%, #0e0d0c 0%, transparent 70%),
+      linear-gradient(to top, #0e0d0c 0%, #0e0d0c80 20%, transparent 50%),
+      linear-gradient(to bottom, #0e0d0c99, transparent 25%)}
+  @media (max-width:767px){ .hero-img::after{background:linear-gradient(to top, #0e0d0c 0%, #0e0d0cd9 40%, #0e0d0c73 70%, #0e0d0cb3 100%)} }
+  .hero .frame{position:relative; z-index:3; min-height:100svh; display:flex; flex-direction:column; justify-content:flex-end; padding-top:130px; padding-bottom:clamp(40px, 6vw, 72px)}
+  .hero-copy{padding-inline:var(--pad); max-width:1240px}
+  .rule{display:inline-block; width:48px; height:1px; background:var(--accent); vertical-align:middle; margin-right:12px}
+  .hero h1{margin-top:clamp(28px, 4vw, 52px)}
+  .hero .lead{margin-top:clamp(24px, 3vw, 40px); max-width:640px}
+  .hero-ctas{margin-top:clamp(32px, 3.5vw, 48px); display:flex; flex-wrap:wrap; gap:16px 32px; align-items:center}
+  .avail{display:none}
+  @media (min-width:1024px){
+    .avail{display:block; position:absolute; right:var(--pad); bottom:clamp(40px, 6vw, 72px); width:340px; padding:22px 24px; background:#0e0d0ce0; border:1px solid var(--line); backdrop-filter:blur(8px); transition:transform .6s var(--spring)}
+    .avail:hover{transform:translateY(-4px)}
+  }
+  .dot{display:inline-block; width:8px; height:8px; background:var(--green); margin-right:10px; vertical-align:1px; animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{50%{opacity:.35}}
+  .load{opacity:0; transform:translateY(22px); animation:up 1.1s var(--ease) forwards}
+  .load.d1{animation-delay:.15s}.load.d2{animation-delay:.3s}.load.d3{animation-delay:.45s}.load.d4{animation-delay:.6s}.load.d5{animation-delay:.85s}
+  @keyframes up{to{opacity:1; transform:none}}
+
+  /* stats */
+  .stats{background:var(--bg); border-bottom:1px solid var(--line)}
+  .stats .grid4{display:grid; grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media (min-width:900px){ .stats .grid4{grid-template-columns:repeat(4,minmax(0,1fr))} }
+  .stat{padding:24px var(--pad) 26px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); position:relative; transition:background-color .3s}
+  @media (min-width:900px){ .stat{border-bottom:0} }
+  .stat:last-child{border-right:0}
+  .stat-n{font-family:var(--serif); font-weight:500; font-size:clamp(34px, 3vw, 46px); line-height:1.1; letter-spacing:-0.01em}
+  .stat-n small{font-size:.48em; color:var(--ink-2); margin-left:4px; letter-spacing:0}
+  .stat-l{margin-top:6px; font-size:16px; color:var(--ink-2)}
+  .stat-acc{background:var(--accent-cell)}
+  .stat-acc .stat-n{color:var(--accent)}
+  .stat-acc svg{position:absolute; top:22px; right:22px; color:var(--accent); transition:transform .5s var(--spring)}
+  .stat-acc:hover svg{transform:translate(3px,-3px)}
+  .stat-acc:focus-visible{outline:2px solid var(--accent); outline-offset:-2px}
+
+  /* section head */
+  .shead{display:flex; justify-content:space-between; align-items:flex-start; gap:24px}
+  .shead .label{white-space:nowrap}
+  @media (max-width:639px){ .shead .label{display:none} .hero .rule{display:none} .task{min-height:0} }
+
+  /* practices */
+  .pr-head{display:grid; gap:28px; padding-block:var(--sec) clamp(48px, 5vw, 72px)}
+  @media (min-width:1024px){ .pr-head{grid-template-columns:300px 1fr; align-items:start} }
+  .pr-title{font-family:var(--serif); font-style:italic; font-weight:500; font-size:clamp(34px, 3.8vw, 54px); line-height:1.1; letter-spacing:-0.01em}
+  .pr{display:grid; border-top:1px solid var(--line)}
+  .pr > div, .aud > div, .proc-g > div, .ct-g > div, .faq-g > div, .cp > div{min-width:0}
+  @media (min-width:1024px){ .pr{grid-template-columns:420px 1fr} }
+  .tabs{display:block; border-bottom:1px solid var(--line)}
+  .tabs::-webkit-scrollbar{display:none}
+  @media (min-width:1024px){ .tabs{display:block; border-bottom:0; border-right:1px solid var(--line); overflow:visible} }
+  .tab{display:flex; align-items:center; gap:14px; width:100%; text-align:left; padding:20px 28px; border-bottom:1px solid var(--line); color:var(--ink-2); font-size:18px; position:relative; flex:none; white-space:normal; min-height:64px; cursor:pointer; transition:color .3s}
+  .tab::before{content:""; position:absolute; left:-1px; top:0; bottom:0; width:2px; background:var(--accent); transform:scaleY(0); transition:transform .5s var(--ease)}
+  .tab .num{font-family:var(--sans); font-size:15px; font-weight:600; letter-spacing:.04em; color:var(--ink-3); min-width:20px; transition:color .3s}
+  .tab .tarr{margin-left:auto; flex:none; color:var(--ink-3); transition:transform .5s var(--spring)}
+  .tab:hover{color:var(--ink)}
+  .tab:hover .tarr{transform:translateX(4px)}
+  .tab:active{opacity:.7}
+  .tab[aria-selected="true"]{color:var(--ink); background:#f2efe80d; font-weight:600}
+  .tab[aria-selected="true"]::before{transform:none}
+  .tab[aria-selected="true"] .num{color:var(--accent-text)}
+  .pr-aside{padding:28px; display:none}
+  @media (min-width:1024px){ .pr-aside{display:block} }
+  .pane{padding:clamp(20px, 3.4vw, 48px)}
+  .pane[hidden]{display:none}
+  .pane.is-anim .pane-img, .pane.is-anim .pane-txt{animation:up .8s var(--ease) both}
+  .pane.is-anim .pane-txt{animation-delay:.08s}
+  .media{position:relative; overflow:hidden; background:var(--bg-3)}
+  .media img{width:100%; height:100%; object-fit:cover; transition:transform 1.4s var(--ease)}
+  .media::before{content:""; position:absolute; inset:0; z-index:1; background:#34201e; mix-blend-mode:multiply; opacity:.35; pointer-events:none}
+  .media::after{content:""; position:absolute; inset:0; z-index:2; background:linear-gradient(to top, #09090899, transparent 55%); pointer-events:none}
+  .pane-img{aspect-ratio:16/7}
+  .pane-txt{margin-top:28px}
+  .pane h3{margin-top:14px}
+  .pane .body{margin-top:16px; max-width:700px}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px}
+  .chip{font-size:15px; padding:8px 14px; border:1px solid var(--line-3); color:var(--ink); line-height:1.4}
+  .chip-sm{font-size:14px; letter-spacing:.02em; text-transform:none; padding:8px 14px; color:var(--ink-2)}
+  .result{margin-top:26px; padding-top:20px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; justify-content:space-between; gap:18px 32px; align-items:flex-end}
+  .result p{max-width:560px; font-size:17px; color:var(--ink-2)}
+  .result b{color:var(--ink); font-weight:500}
+
+
+  /* section head */
+  .sec-head{display:grid; gap:20px 64px; align-items:end}
+  @media (min-width:1024px){ .sec-head{grid-template-columns:1.3fr 1fr} }
+  .sec-head .lead{max-width:520px}
+
+  /* practice cards */
+  .pgrid{display:grid; gap:20px; margin-top:clamp(40px, 4vw, 56px); grid-template-columns:minmax(0,1fr)}
+  @media (min-width:760px){ .pgrid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  @media (min-width:1150px){ .pgrid{grid-template-columns:repeat(3,minmax(0,1fr))} }
+  .pcard{display:flex; flex-direction:column; background:var(--bg-3); border:1px solid var(--line); transition:transform .6s var(--spring), border-color .3s}
+  .pcard:hover{transform:translateY(-4px); border-color:var(--line-3)}
+  .pcard:hover .media img{transform:scale(1.04)}
+  .pcard-img{aspect-ratio:16/9}
+  .pcard-b{display:flex; flex-direction:column; flex:1; padding:24px 26px 26px}
+  .pcard-n{font-size:15px; font-weight:600; color:var(--accent-text); letter-spacing:.04em}
+  .pcard-t{margin-top:6px; font-family:var(--serif); font-weight:600; font-size:clamp(23px, 2vw, 30px); line-height:1.15; color:var(--ink)}
+  .pcard-d{margin-top:12px; font-size:17px; line-height:1.6; color:var(--ink-2)}
+  .ticks{margin-top:18px; padding-top:16px; border-top:1px solid var(--line); display:grid; gap:8px}
+  .ticks li{display:flex; gap:12px; font-size:16px; line-height:1.5; color:var(--ink)}
+  .ticks li::before{content:""; flex:none; width:7px; height:7px; margin-top:9px; background:var(--accent)}
+  .pcard-l{margin-top:auto; padding-top:20px; align-self:flex-start}
+
+  /* process steps */
+  .psteps{display:grid; margin-top:clamp(40px, 4vw, 56px); border-top:1px solid var(--line-2); border-left:1px solid var(--line-2); grid-template-columns:minmax(0,1fr)}
+  @media (min-width:700px){ .psteps{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  @media (min-width:1150px){ .psteps{grid-template-columns:repeat(3,minmax(0,1fr))} }
+  .pstep{--c:0; position:relative; isolation:isolate; padding:30px 28px 32px; border-right:1px solid var(--line-2); border-bottom:1px solid var(--line-2)}
+  /* progress line drawn across the top of a reached step */
+  .pstep::before{content:""; position:absolute; left:-1px; right:-1px; top:-1px; height:2px; background:var(--accent); transform:scaleX(0); transform-origin:left; transition:transform .9s var(--ease) calc(var(--c) * 160ms)}
+  /* soft glow on hover */
+  .pstep::after{content:""; position:absolute; inset:0; z-index:-1; background:radial-gradient(90% 80% at 0% 0%, #ff544f1c, transparent 65%); opacity:0; transition:opacity .5s var(--ease)}
+  .pstep.is-on::before{transform:scaleX(1)}
+  .pstep:hover::after{opacity:1}
+  .pstep-n{position:relative; display:grid; place-items:center; width:52px; height:52px; border:1.5px solid var(--accent); color:var(--accent-text); font-size:18px; font-weight:600; letter-spacing:.02em; transition:transform .6s var(--spring)}
+  /* filled state: coral square with dark number fades and scales in over the outline */
+  .pstep-n::after{content:attr(data-n); position:absolute; inset:-1.5px; display:grid; place-items:center; background:var(--accent); color:var(--bg-3); opacity:0; transform:scale(.55); transition:opacity .5s var(--ease) calc(var(--c) * 160ms + 120ms), transform .7s var(--spring) calc(var(--c) * 160ms + 120ms)}
+  .pstep.is-on .pstep-n::after{opacity:1; transform:none}
+  /* "you are here": pulsing ring around the furthest reached step */
+  .pstep-n::before{content:""; position:absolute; inset:-1.5px; border:1.5px solid var(--accent); opacity:0; pointer-events:none}
+  .pstep.is-cur .pstep-n::before{animation:pulse-ring 2.4s var(--ease) infinite; animation-delay:calc(var(--c) * 160ms + 700ms)}
+  @keyframes pulse-ring{0%{opacity:.7; transform:scale(1)} 70%, 100%{opacity:0; transform:scale(1.55)}}
+  .pstep:hover .pstep-n{transform:translateY(-4px)}
+  .pstep-t{margin-top:20px; font-family:var(--serif); font-weight:600; font-size:clamp(26px, 2.1vw, 30px); line-height:1.15; transition:transform .6s var(--spring)}
+  .pstep:hover .pstep-t{transform:translateX(4px)}
+  .pstep-d{margin-top:10px; font-size:17px; line-height:1.6; color:var(--ink-2)}
+  @media (max-width:699px){ .pstep{display:grid; grid-template-columns:44px 1fr; align-items:center; gap:14px 16px; padding:22px 20px} .pstep-n{width:44px; height:44px} .pstep-t{margin-top:0; font-size:26px} .pstep-d{grid-column:1 / -1; margin-top:0} }
+  .terms{margin-top:clamp(64px, 7vw, 96px)}
+  .terms-in{display:grid; gap:16px 64px; align-items:end}
+  @media (min-width:1024px){ .terms-in{grid-template-columns:1.3fr 1fr} }
+  .terms-in .body{color:var(--ink-2); max-width:520px}
+  .terms-in .lnk{margin-top:4px}
+  .terms-grid{display:grid; margin-top:clamp(32px, 3.5vw, 48px); border-top:1px solid var(--line-2); border-left:1px solid var(--line-2); grid-template-columns:minmax(0,1fr)}
+  @media (min-width:1150px){ .terms-grid{grid-template-columns:repeat(3,minmax(0,1fr))} }
+  .term{position:relative; isolation:isolate; padding:30px 28px 32px; border-right:1px solid var(--line-2); border-bottom:1px solid var(--line-2)}
+  .term::after{content:""; position:absolute; inset:0; z-index:-1; background:radial-gradient(90% 80% at 0% 0%, #ff544f1f, transparent 65%); opacity:0; transition:opacity .5s var(--ease)}
+  .term:hover::after{opacity:1}
+  @media (min-width:640px) and (max-width:1149px){ .term{display:grid; grid-template-columns:60px minmax(0,1fr); column-gap:24px; align-items:center} .term .tk-ic{grid-row:1 / 3} .term-t{margin-top:0} }
+  .term .tk-ic{width:60px; height:60px}
+  .term .tk-ic svg{width:38px; height:38px}
+  .term:hover .tk-ic::after{opacity:1}
+  .term:hover .tk-ic svg{transform:translateY(-3px) scale(1.06)}
+  .term-t{margin-top:24px; font-family:var(--serif); font-weight:600; font-size:clamp(24px, 1.9vw, 28px); line-height:1.15; color:var(--ink)}
+  .term p{margin-top:8px; font-size:17px; line-height:1.55; color:var(--ink-2)}
+  @media (max-width:639px){ .term{display:grid; grid-template-columns:44px minmax(0,1fr); align-items:center; gap:14px 16px; padding:22px 20px} .term .tk-ic{width:44px; height:44px} .term .tk-ic svg{width:28px; height:28px} .term-t{margin-top:0; font-size:24px} .term p{grid-column:1 / -1; margin-top:0} }
+
+  /* tasks CTA */
+  .tasks{display:grid; grid-template-columns:minmax(0,1fr); border-top:1px solid var(--line-2); border-left:1px solid var(--line-2)}
+  @media (min-width:640px){ .tasks{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  @media (min-width:640px) and (max-width:1023px){ .task{min-height:200px; gap:28px; padding:24px} }
+  @media (min-width:640px) and (max-width:1199px){ .task:last-child:nth-child(odd){grid-column:1 / -1} }
+  @media (min-width:1200px){ .tasks{grid-template-columns:repeat(3,minmax(0,1fr))} }
+  .task{display:flex; flex-direction:column; justify-content:space-between; gap:36px; min-height:236px; padding:28px 28px 30px; border-bottom:1px solid var(--line-2); border-right:1px solid var(--line-2); position:relative; isolation:isolate; text-align:left; cursor:pointer}
+  .task::before{content:""; position:absolute; inset:0; z-index:-1; background:radial-gradient(120% 90% at 0% 0%, #ff544f1f, transparent 60%), var(--accent-cell); opacity:0; transition:opacity .45s var(--ease)}
+  .task:hover::before, .task:focus-visible::before{opacity:1}
+  .task:active{opacity:.8}
+  .task-top{display:flex; justify-content:space-between; align-items:flex-start}
+  .tk-ic{--tile:var(--bg-4); position:relative; display:grid; place-items:center; width:76px; height:76px; flex:none; background:var(--tile); border:1px solid var(--line-3); color:var(--ink-2);}
+  .tk-ic::after{content:""; position:absolute; inset:-1px; border:1px solid var(--accent); opacity:0; transition:opacity .4s var(--ease)}
+  .tk-ic svg{width:48px; height:48px; overflow:visible; transition:transform .6s var(--spring)}
+  .tk-ic .a{stroke:var(--accent)}
+  .tk-ic .af{fill:var(--accent); stroke:none}
+  .tk-ic .k{fill:var(--tile)}
+  .task:hover .tk-ic::after, .task:focus-visible .tk-ic::after{opacity:1}
+  .task:hover .tk-ic svg, .task:focus-visible .tk-ic svg{transform:translateY(-3px) scale(1.06)}
+  .task-t{font-family:var(--sans); font-size:clamp(18px, 1.4vw, 20px); font-weight:500; line-height:1.4; letter-spacing:-0.005em; color:var(--ink)}
+  .task-f{display:grid; place-items:center; width:40px; height:40px; flex:none; border:1px solid var(--line-2); color:var(--ink-3); transition:transform .5s var(--spring)}
+  .task-f svg{transition:transform .5s var(--spring)}
+  .task:hover .task-f{transform:translate(2px,-2px)}
+  .task:hover .task-f svg{transform:translate(2px,-2px)}
+  @media (max-width:639px){
+    .task{gap:16px; min-height:0; padding:18px 20px 22px}
+    .tk-ic{width:52px; height:52px}
+    .tk-ic svg{width:34px; height:34px}
+    .task-t{font-size:17px}
+    .task-f{width:34px; height:34px}
+  }
+  .strip{padding-block:clamp(48px, 6vw, 80px) var(--sec)}
+  /* CTA panel: light surface on the dark page, maximum contrast, no decoration */
+  .cta{display:grid; gap:32px; align-items:center; padding:clamp(32px, 5vw, 72px); background:var(--ink); color:#171513; border:1px solid var(--ink)}
+  .cta-copy{max-width:780px}
+  .cta-t{font-family:var(--serif); font-weight:600; font-size:clamp(32px, 3.4vw, 50px); line-height:1.1; letter-spacing:-0.02em; color:#171513}
+  .cta-t em{font-style:italic; font-weight:600; color:var(--accent-3)}
+  .cta-t em{white-space:nowrap}
+  @media (max-width:639px){ .cta-br{display:none} }
+  .cta-b{margin-top:20px; font-size:18px; line-height:1.7; color:#3a3530; max-width:620px}
+  .cta-acts{display:flex; flex-wrap:wrap; gap:12px}
+  @media (min-width:1100px){ .cta{grid-template-columns:minmax(0,1fr) auto; gap:48px} .cta-acts{flex-direction:column; align-items:stretch} .cta-acts .btn{justify-content:space-between} }
+  @media (max-width:639px){ .cta-acts{flex-direction:column; align-items:stretch} .cta-acts .btn{justify-content:center} }
+  .btn-ink{background:#171513; color:var(--ink); height:64px; padding:0 32px; font-size:18px}
+  .btn-ink .arr{color:var(--accent)}
+  .btn-ink::after{content:""; position:absolute; inset:0; z-index:-1; background:var(--accent-3); opacity:0; transition:opacity .3s var(--ease)}
+  .btn-ink:hover::after{opacity:1}
+  .btn-ink:hover .arr{color:var(--ink)}
+  .btn-ink:active{transform:scale(.97)}
+  .btn-edge{color:#171513; height:64px; padding:0 32px; font-size:18px; border:2px solid #171513}
+  .btn-edge::after{content:""; position:absolute; inset:0; z-index:-1; background:#171513; opacity:0; transition:opacity .3s var(--ease)}
+  .btn-edge:hover::after{opacity:.08}
+  .btn-ink:focus-visible, .btn-edge:focus-visible{outline:2px solid #171513; outline-offset:3px}
+
+  /* audience */
+  .aud{display:grid; gap:clamp(32px, 4vw, 64px)}
+  @media (min-width:1024px){ .aud{grid-template-columns:minmax(0,1fr) minmax(0,1fr)} }
+  .aud-img{aspect-ratio:1/1}
+  .seg{display:grid; gap:0; margin-top:32px; border-top:1px solid var(--line)}
+  @media (min-width:768px){ .seg{grid-template-columns:1fr 1fr} }
+  .seg > div{padding:22px 0; border-bottom:1px solid var(--line)}
+  @media (min-width:768px){ .seg > div:first-child{padding-right:28px; border-right:1px solid var(--line)} .seg > div:last-child{padding-left:28px} }
+  .seg p:not(.label){margin-top:10px; font-size:17px; color:var(--ink-2); line-height:1.65}
+
+  /* cases */
+  .cases{display:grid; gap:16px; margin-top:clamp(40px, 4vw, 60px)}
+  @media (min-width:768px){ .cases{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  .case{background:var(--bg-3); border:1px solid var(--line); display:flex; flex-direction:column; transition:transform .6s var(--spring), border-color .3s}
+  .case:hover{transform:translateY(-6px); border-color:var(--line-3)}
+  .case:hover .media img{transform:scale(1.05)}
+  .case .media{aspect-ratio:16/10}
+  @media (min-width:768px){ .case .media{aspect-ratio:2/1} .case-b{padding:28px 32px 32px} }
+  .case-b{padding:24px; display:flex; flex-direction:column; flex:1}
+  .case h3{margin-top:12px; font-size:21px; line-height:1.3; font-weight:500; letter-spacing:-0.01em}
+  @media (min-width:768px) and (max-width:1023px){ .case-b{padding:24px} .case h3{font-size:20px} }
+  .case p.d{margin-top:12px; font-size:16px; line-height:1.65; color:var(--ink-2)}
+  .case .res{margin-top:auto; padding-top:18px}
+  .case .res div{border-top:1px solid var(--line); padding-top:14px; font-size:16px; font-weight:500; color:var(--ink); line-height:1.5; display:flex; gap:10px}
+  .case .res div::before{content:""; flex:none; width:6px; height:6px; margin-top:7px; background:var(--accent)}
+
+  /* process */
+  .proc{background:var(--bg-2)}
+  .proc-g{display:grid}
+  @media (min-width:1024px){ .proc-g{grid-template-columns:588px 1fr} }
+  .proc-l{padding:var(--sec) var(--pad) 48px}
+  @media (min-width:1024px){ .proc-l{border-right:1px solid var(--line)} .proc-sticky{position:sticky; top:132px} }
+  .idx{margin-top:40px; border-left:2px solid var(--accent); padding-left:16px; display:none}
+  @media (min-width:1024px){ .idx{display:block} }
+  .idx a{display:block; padding:9px 0; font-size:14px; letter-spacing:.06em; text-transform:uppercase; font-weight:500; color:var(--ink-3); transition:color .3s}
+  .idx a.is-done{color:var(--ink-2)}
+  .idx a.is-active{color:var(--accent-text)}
+  .idx a:hover{color:var(--ink)}
+  .idx a:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+  .step{padding:clamp(44px, 5vw, 72px) var(--pad); border-bottom:1px solid var(--line)}
+  .step:first-child{padding-top:var(--sec)}
+  .step:last-child{border-bottom:0}
+    .step-n{display:flex; align-items:center; gap:14px; font-family:var(--sans); font-weight:300; letter-spacing:-0.02em; font-size:clamp(40px, 3.6vw, 52px); line-height:1}
+  .step-n::before{content:""; width:8px; height:8px; background:var(--accent)}
+  .step h3{margin-top:28px}
+  .step .eyebrow{margin-top:18px}
+  .step .body{margin-top:16px; max-width:660px}
+  .step .media{margin-top:28px; aspect-ratio:700/240}
+  .step .media img{filter:grayscale(1) contrast(1.05)}
+  .cells{display:grid; grid-template-columns:repeat(var(--c,3),1fr); margin-top:28px; border:1px solid var(--line)}
+  .cells > div{padding:16px 10px; text-align:center; border-right:1px solid var(--line)}
+  .cells > div:last-child{border-right:0}
+  .cells b{display:block; font-size:16px; font-weight:600; color:var(--ink)}
+  .cells span{display:block; font-size:15px; color:var(--ink-2); margin-top:2px}
+  @media (max-width:639px){ .cells.c4{--c:2} .cells.c4 > div:nth-child(2){border-right:0} .cells.c4 > div:nth-child(-n+2){border-bottom:1px solid var(--line)} }
+
+  /* comparison */
+  .cmp-wrap{margin-top:clamp(40px, 4vw, 56px); overflow-x:auto; scrollbar-width:thin}
+  .cmp{width:100%; border-collapse:collapse; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .cmp th, .cmp td{border-bottom:1px solid var(--line); padding:26px 28px; vertical-align:middle}
+  .cmp th:first-child, .cmp td:first-child{padding-left:0}
+  .cmp th{font-weight:600; font-size:17px; text-align:center; white-space:nowrap}
+  .cmp th:first-child, .cmp td:first-child{text-align:left; width:40%}
+  .cmp td:first-child{font-size:clamp(16px, 1.3vw, 20px); color:var(--ink); font-weight:400; line-height:1.5}
+  .cmp td{text-align:center}
+  .cmp .me{background:var(--accent-cell); box-shadow:inset 1px 0 0 var(--accent), inset -1px 0 0 var(--accent); width:20%}
+  .cmp thead .me{box-shadow:inset 1px 0 0 var(--accent), inset -1px 0 0 var(--accent), inset 0 1px 0 var(--accent)}
+  .cmp tbody tr:last-child .me{box-shadow:inset 1px 0 0 var(--accent), inset -1px 0 0 var(--accent), inset 0 -1px 0 var(--accent)}
+  @media (min-width:768px) and (max-width:1023px){ .cmp th, .cmp td{padding:22px 12px} .cmp th:first-child, .cmp td:first-child{width:34%} .cmp .me-h{font-size:22px} .mk{font-size:16px; gap:8px} }
+  .cmp .me-h{font-family:var(--serif); font-weight:600; font-size:28px; color:var(--accent)}
+  @media (max-width:767px){
+    .cmp-wrap{overflow:visible}
+    .cmp, .cmp tbody, .cmp tr, .cmp td{display:block; width:auto; min-width:0}
+    .cmp{border:0}
+    .cmp thead{display:none}
+    .cmp tbody{display:grid; gap:12px}
+    .cmp tr{border:1px solid var(--line); background:var(--bg-3)}
+    .cmp td, .cmp td:first-child{width:auto; padding:14px 18px; border-bottom:1px solid var(--line); text-align:left; box-shadow:none}
+    .cmp td:first-child{padding:18px; font-size:18px; font-weight:500}
+    .cmp td:last-child{border-bottom:0}
+    .cmp td[data-col]{display:flex; justify-content:space-between; align-items:center; gap:16px}
+    .cmp td[data-col]::before{content:attr(data-col); font-size:16px; color:var(--ink-2)}
+    .cmp td.me{width:auto; background:var(--accent-cell); box-shadow:none}
+    .cmp td[data-col]::before{white-space:nowrap}
+    .cmp tbody tr:last-child .me{box-shadow:none}
+    .cmp td.me::before{color:var(--accent-text); font-weight:600}
+  }
+  /* comparison: animated reveal + hover */
+  .cmp tbody td{position:relative}
+  .cmp tbody td::after{content:""; position:absolute; inset:0; background:#f2efe80a; opacity:0; pointer-events:none; transition:opacity .35s var(--ease)}
+  .cmp tbody tr:hover td::after{opacity:1}
+  .cmp tbody td:first-child{transition:transform .6s var(--spring)}
+  @media (hover:hover){ .cmp tbody tr:hover td:first-child{transform:translateX(6px)} }
+  .cmp .mk svg{transition:transform .5s var(--spring)}
+  .cmp tbody tr:hover .mk svg{transform:scale(1.14)}
+  .cmp .me .mk{position:relative}
+  .cmp .me .mk::after{content:""; position:absolute; left:0; top:50%; width:24px; height:24px; margin-top:-12px; border:1.5px solid var(--accent); border-radius:50%; opacity:0; pointer-events:none}
+  .cmp.anim tbody td:first-child{opacity:0; transform:translateX(-16px)}
+  .cmp.anim .mk{opacity:0; transform:translateY(10px)}
+  .cmp.anim .mk svg{transform:scale(.2) rotate(-30deg)}
+  .cmp.anim .me-h{opacity:0; transform:translateY(12px)}
+  .cmp.anim.is-in .me-h{opacity:1; transform:none; transition:opacity .6s var(--ease), transform .9s var(--spring)}
+  .cmp.anim.is-in tbody td:first-child{opacity:1; transform:none; transition:opacity .6s var(--ease) var(--d), transform .9s var(--spring) var(--d)}
+  .cmp.anim.is-in .mk{opacity:1; transform:none; transition:opacity .5s var(--ease) var(--d), transform .8s var(--spring) var(--d)}
+  .cmp.anim.is-in .mk svg{transform:none; transition:transform .9s var(--spring) var(--d)}
+  .cmp.anim.is-in .me .mk::after{animation:cmp-ring 1.3s var(--ease) calc(var(--d) + 350ms) 1}
+  .cmp.anim.is-in tbody tr:hover .mk svg{transform:scale(1.14); transition-delay:0s}
+  .cmp.anim.is-in tbody tr:hover td:first-child{transition-delay:0s}
+  @keyframes cmp-ring{0%{opacity:.85; transform:scale(1)} 100%{opacity:0; transform:scale(2.4)}}
+  .mk{display:inline-flex; align-items:center; gap:10px; font-size:17px; font-weight:500; line-height:1; white-space:nowrap}
+  .mk svg{width:24px; height:24px; flex:none}
+  .mk-y{color:var(--ink)} .mk-y svg{color:var(--ink)}
+  .cmp .me .mk-y{color:var(--accent-text); font-weight:600} .cmp .me .mk-y svg{color:var(--accent)}
+  .mk-p{color:var(--ink-2)} .mk-p svg{color:var(--ink-3)}
+  .mk-n{color:var(--ink-3)}
+
+  /* testimonials */
+  .tgrid{display:grid; gap:16px; margin-top:clamp(40px, 4vw, 56px); grid-template-columns:minmax(0,1fr)}
+  @media (min-width:768px){ .tgrid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  @media (min-width:1200px){ .tgrid{grid-template-columns:repeat(3,minmax(0,1fr))} }
+  .tst{padding:28px; border:1px solid var(--line); background:var(--bg-3); transition:transform .6s var(--spring)}
+  .tst:hover{transform:translateY(-6px)}
+  .tst-cta{display:flex; flex-direction:column; justify-content:center; background:var(--accent-cell); border-color:#ff544f66}
+  .tst-cta p.t-3{color:var(--ink); font-size:clamp(26px, 2.2vw, 32px)}
+  .tst-cta:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+  .tst-cta:active{transform:scale(.99)}
+  .tst-h{display:flex; gap:12px; align-items:center}
+  .ava{width:48px; height:48px; display:grid; place-items:center; flex:none; background:var(--accent-cell); color:var(--accent); font-family:var(--sans); font-weight:500; font-size:18px}
+  .tst-n{font-size:17px; font-weight:500; line-height:1.3}
+  .tst-r{font-size:15px; color:var(--ink-3); line-height:1.4}
+  .stars{display:flex; gap:4px; margin-top:20px; color:var(--accent)}
+  .tst p{margin-top:16px; font-size:18px; line-height:1.65; color:var(--ink-2); font-weight:400}
+
+  /* clients & partners */
+  .cp{display:grid; gap:16px; margin-top:clamp(40px, 4vw, 56px)}
+  @media (min-width:1024px){ .cp{grid-template-columns:1.25fr 1fr} }
+  .panel{border:1px solid var(--line); background:var(--bg-4); display:flex; flex-direction:column}
+  .panel-h{padding:20px 24px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; gap:16px; align-items:center}
+  .logos{display:grid; grid-template-columns:minmax(0,1fr); flex:1; grid-auto-rows:1fr}
+  @media (min-width:640px){ .logos{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  .logos div{min-height:104px; display:grid; place-items:center; padding:16px; text-align:center; border-right:1px solid var(--line); border-bottom:1px solid var(--line); font-family:var(--sans); font-size:17px; font-weight:500; color:var(--ink-2); line-height:1.35; transition:color .3s}
+  .logos div:hover{color:var(--ink)}
+  @media (min-width:640px){ .logos div:nth-child(2n){border-right:0} .logos div:nth-last-child(-n+2){border-bottom:0} }
+  @media (max-width:639px){ .logos div{min-height:72px; border-right:0} .logos div:last-child{border-bottom:0} }
+  .ugp{padding:28px 24px; display:flex; flex-direction:column; gap:16px}
+  .ugp-n{font-family:var(--serif); font-weight:600; font-size:clamp(22px, 6vw, 34px); line-height:1.1; white-space:nowrap}
+
+
+  /* photo band */
+  .band{position:relative; overflow:hidden; background:var(--bg-hero); min-height:clamp(420px, 52vw, 680px); display:flex; align-items:flex-end}
+  .band-img{position:absolute; inset:0}
+  .band-img img{width:100%; height:100%; object-fit:cover}
+  .band-img::before{content:""; position:absolute; inset:0; z-index:1; background:#34201e; mix-blend-mode:multiply; opacity:.35}
+  .band-img::after{content:""; position:absolute; inset:0; z-index:2; background:linear-gradient(to top, #0e0d0ce6 0%, #0e0d0c66 45%, #0e0d0c1a 100%)}
+  .band-in{position:relative; z-index:3; width:100%; padding-block:var(--sec) clamp(48px, 6vw, 88px)}
+  .band-t{text-wrap:balance; font-family:var(--serif); font-weight:500; font-size:clamp(34px, 4.4vw, 64px); line-height:1.08; letter-spacing:-0.02em; max-width:900px; color:var(--ink)}
+  .band-s{margin-top:16px; font-size:18px; color:var(--ink-2)}
+  /* audience list */
+  .aud-b{align-self:center} .aud-b .aud-list{margin-top:32px}
+  .aud-list{margin-top:28px; display:grid; grid-template-columns:minmax(0,1fr); border-top:1px solid var(--line)}
+  @media (min-width:640px) and (max-width:1023px), (min-width:1280px){ .aud-list{grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:32px} }
+  .aud-list li{display:flex; gap:12px; padding:16px 0; border-bottom:1px solid var(--line); font-size:17px; line-height:1.45; color:var(--ink)}
+  .aud-list li::before{content:""; flex:none; width:7px; height:7px; margin-top:8px; background:var(--accent)}
+  /* partner photo, faq photo */
+  .ugp-img{aspect-ratio:16/9}
+  .faq-img{margin-top:40px; aspect-ratio:4/3; max-width:420px}
+  @media (max-width:1023px){ .faq-img{display:none} }
+
+
+  /* FAQ */
+  .faq-g{display:grid; gap:40px; padding-block:var(--sec)}
+  @media (min-width:1024px){ .faq-g{grid-template-columns:500px 1fr; gap:64px} .faq-l{position:sticky; top:132px; align-self:start} }
+  .fgroup + .fgroup{margin-top:48px}
+  .fgroup > .label{padding-bottom:16px; border-bottom:1px solid var(--line-2); font-size:20px; color:var(--ink)}
+  details{border-bottom:1px solid var(--line)}
+  details > summary{list-style:none; cursor:pointer; display:flex; gap:20px; align-items:flex-start; padding:22px 0; font-size:clamp(17px, 1.35vw, 20px); line-height:1.45; color:var(--ink); transition:opacity .3s}
+  details > summary::-webkit-details-marker{display:none}
+  details > summary:hover{opacity:.8}
+  details > summary:active{opacity:.6}
+  summary .q-n{font-family:var(--sans); font-size:15px; font-weight:600; letter-spacing:.04em; color:var(--ink-3); min-width:26px; line-height:2.2}
+  details[open] summary .q-n{color:var(--accent-text)}
+  .pm{margin-left:auto; flex:none; width:36px; height:36px; border:1.5px solid var(--line-3); position:relative; margin-top:1px}
+  .pm::before, .pm::after{content:""; position:absolute; left:50%; top:50%; width:14px; height:2px; background:var(--ink); transform:translate(-50%,-50%); transition:transform .5s var(--spring)}
+  .pm::after{transform:translate(-50%,-50%) rotate(90deg)}
+  details[open] .pm::after{transform:translate(-50%,-50%) rotate(0deg)}
+  .ans{padding:0 56px 26px 0; color:var(--ink-2); font-size:18px; font-weight:400; line-height:1.7; max-width:780px}
+  details[open] .ans{animation:up .6s var(--ease)}
+  @media (max-width:639px){ .ans{padding-right:0} }
+
+  /* contact */
+  .contact{position:relative; overflow:hidden; background:var(--bg-hero)}
+  .contact-bg{position:absolute; inset:0}
+  .contact-bg img{width:100%; height:100%; object-fit:cover; opacity:.55}
+  .contact-bg::before{content:""; position:absolute; inset:0; z-index:1; background:#1d1c1c; mix-blend-mode:multiply; opacity:.6}
+  .contact-bg::after{content:""; position:absolute; inset:0; z-index:2; background:radial-gradient(80% 60% at 20% 30%, transparent, #0e0d0ccc 70%), linear-gradient(to top, #0e0d0c 0%, #0e0d0c80 40%, #0e0d0ccc 100%)}
+  .contact .frame{z-index:3}
+  .ct-g{display:grid}
+  @media (min-width:1024px){ .ct-g{grid-template-columns:587px 1fr} .ct-l{border-right:1px solid var(--line)} .ct-sticky{position:sticky; top:132px} }
+  .ct-l{padding:var(--sec) var(--pad) 40px}
+  .ct-r{padding:var(--sec) var(--pad); padding-left:clamp(20px, 8vw, 152px)}
+  @media (max-width:1023px){ .ct-r{padding-top:24px; padding-left:var(--pad)} }
+  form{margin-top:0}
+  .fld{position:relative; margin-top:22px}
+  .fld label{display:block; font-size:16px; font-weight:600; color:var(--ink); margin-bottom:8px}
+  .fld label i{font-style:normal; font-weight:400; color:var(--ink-3)}
+  .fld label b{color:var(--accent-text); font-weight:600}
+  .fld input, .fld select, .fld textarea{width:100%; min-height:56px; background:var(--field); border:1.5px solid var(--line-3); outline:0; color:var(--ink); font-family:var(--sans); font-size:18px; font-weight:400; line-height:1.5; padding:13px 16px; transition:border-color .25s}
+  .fld input:hover, .fld select:hover, .fld textarea:hover{border-color:#f2efe899}
+  .fld input:focus, .fld select:focus, .fld textarea:focus{border-color:var(--ink); outline:2px solid var(--accent); outline-offset:2px}
+  .fld.err input, .fld.err textarea{border-color:var(--accent-2)}
+  .fld textarea{resize:vertical; min-height:130px}
+  .fld input::placeholder, .fld textarea::placeholder{color:var(--ink-4)}
+  .fld select{appearance:none; -webkit-appearance:none; cursor:pointer; padding-right:44px}
+  .fld select option{background:var(--bg-3); color:var(--ink); font-family:var(--sans); font-size:16px}
+  .fld .chev{position:absolute; right:18px; bottom:21px; pointer-events:none; color:var(--ink-2)}
+  .row2{display:grid; gap:0 20px}
+  .topic-chip{display:inline-flex; align-items:center; gap:10px; margin-bottom:12px; padding:6px 6px 6px 14px; background:var(--accent-cell); border:1px solid #ff544f66; font-size:16px; color:var(--ink-2); line-height:1.4}
+  .topic-chip b{color:var(--ink); font-weight:600}
+  .topic-chip[hidden]{display:none}
+  .topic-chip button{display:grid; place-items:center; width:30px; height:30px; color:var(--ink-2); cursor:pointer; transition:transform .4s var(--spring), opacity .3s}
+  .topic-chip button:hover{transform:rotate(90deg)}
+  .topic-chip button:active{opacity:.6}
+  .topic-chip button:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+  @media (min-width:640px){ .row2{grid-template-columns:1fr 1fr} }
+  .hint{font-size:16px; color:var(--ink-3); margin-top:10px}
+  .ferr{font-size:16px; font-weight:500; color:var(--accent-text); margin-top:10px; min-height:0}
+  .check{display:flex; gap:12px; align-items:flex-start; margin-top:28px; font-size:17px; color:var(--ink-2); cursor:pointer; line-height:1.5}
+  .check input{appearance:none; -webkit-appearance:none; flex:none; width:26px; height:26px; margin-top:0; border:1.5px solid #f2efe899; background:#f2efe80d; display:grid; place-items:center; cursor:pointer; transition:background-color .3s, border-color .3s}
+  .check input::after{content:""; width:12px; height:12px; background:var(--bg-3); transform:scale(0); transition:transform .4s var(--spring)}
+  .check input:checked{background:var(--accent); border-color:var(--accent)}
+  .check input:checked::after{transform:scale(1)}
+  .check input:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+  .check a{color:var(--ink); text-decoration:underline; text-underline-offset:3px; text-decoration-color:var(--line-3)}
+  .check a:hover{text-decoration-color:var(--ink)}
+  .cnt{margin-top:8px; font-size:15px; color:var(--ink-4); text-align:right; font-variant-numeric:tabular-nums}
+  .cnt.is-near{color:var(--accent-text)}
+  .hp{position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden}
+  #submit:disabled{opacity:.6; cursor:progress}
+  .ok{display:none; margin-top:40px; padding:32px; border:1px solid var(--line-2); background:#0e0d0ce0;}
+  .ok.is-on{display:block; animation:up .8s var(--ease)}
+  .btn[disabled]{opacity:.6; pointer-events:none}
+
+  /* footer */
+  .foot{background:var(--accent); color:var(--bg-3)}
+  .foot .frame{border-color:transparent}
+  .foot .logo-mark{background:var(--bg-3); color:var(--accent); width:40px; height:40px}
+  .foot-name{font-family:var(--sans); font-weight:500; font-size:20px; line-height:1.1; letter-spacing:-0.01em}
+  .foot-sub{font-size:11px; letter-spacing:.24em; text-transform:uppercase; margin-top:4px}
+  .ico{width:36px; height:36px; display:grid; place-items:center; border:1px solid #17151340; color:var(--bg-3); transition:background-color .3s, color .3s, transform .5s var(--spring)}
+  .ico:hover{background:var(--bg-3); color:var(--accent)}
+  .ico:active{transform:scale(.94)}
+  .ico:focus-visible{outline-color:var(--bg-3)}
+  .foot-in{padding-top:clamp(56px, 6vw, 88px)}
+  .fgrid{display:grid; gap:40px 32px; grid-template-columns:repeat(2, minmax(0,1fr))}
+  .fbrand{grid-column:1 / -1; display:flex; flex-direction:column; align-items:flex-start; gap:20px}
+  .fcol-c{grid-column:1 / -1}
+  .foot-lead{font-size:17px; line-height:1.6; color:#171513; max-width:30ch}
+  .fsoc{display:flex; gap:8px}
+  @media (min-width:640px){ .fgrid{grid-template-columns:repeat(3, minmax(0,1fr))} .fcol-c{grid-column:auto} }
+  @media (min-width:1200px){ .fgrid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr) repeat(2, minmax(0,1fr)); gap:32px} .fbrand{grid-column:auto} }
+  .fcol h4{font-size:17px; font-weight:700; color:#171513; line-height:40px}
+  .fcol ul{margin-top:16px; display:grid; gap:10px; grid-template-columns:minmax(0,1fr)}
+  .fcol a, .fcol li{font-size:17px; color:#171513; transition:color .3s}
+  .fcol a:hover{color:var(--bg-3); text-decoration:underline; text-underline-offset:3px}
+  .fcol a:focus-visible, .fbar a:focus-visible{outline:2px solid var(--bg-3); outline-offset:3px}
+  .wordmark{font-family:var(--serif); font-weight:600; color:var(--accent-3); opacity:.55; font-size:clamp(80px, 17vw, 300px); line-height:.9; letter-spacing:-0.035em; text-align:left; margin-top:clamp(40px, 5vw, 72px); margin-bottom:-.12em; white-space:nowrap; user-select:none; display:block}
+  .fbar{margin-top:0; border-top:1px solid #17151340; padding:22px 0 30px; display:flex; flex-wrap:wrap; gap:12px 28px; align-items:center; font-size:14px; letter-spacing:.04em; text-transform:none}
+  .fbar a{color:var(--bg-3); font-weight:500; transition:opacity .3s}
+  .fbar a:hover{opacity:.7}
+  .fbar .r{margin-left:auto; color:#171513}
+  @media (max-width:767px){ .fbar .r{margin-left:0; width:100%} }
+
+  /* mobile polish: no overflow, 44px tap targets, readable footer */
+  .case{min-width:0}
+  @media (max-width:399px){ .case-b{padding-inline:20px} .case h3{font-size:20px} }
+  .logo{min-height:44px}
+  @media (max-width:359px){ details > summary{gap:12px; font-size:16px} details > summary .pm{width:32px; height:32px} }
+  @media (max-width:1023px){
+    .fcol ul{gap:0; margin-top:6px}
+    .fcol a{display:inline-block; padding-block:11px; min-width:44px; line-height:1.35}
+    .fcol li:not(:has(a)){padding-block:11px; line-height:1.35}
+    .ico{width:44px; height:44px}
+    .fbar{font-size:15px; gap:0 24px}
+    .fbar a{display:inline-block; padding-block:11px}
+    label.check{min-height:44px; align-items:center}
+  }
+
+  .mbar{position:fixed; left:0; right:0; bottom:0; z-index:40; display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:12px 16px calc(12px + env(safe-area-inset-bottom)); background:#0e0d0cf0; backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-top:1px solid var(--line-2); opacity:0; transform:translateY(100%); pointer-events:none; transition:opacity .4s var(--ease), transform .6s var(--ease)}
+  .mbar .btn{justify-content:center; padding:0 12px; height:52px; min-width:0}
+  @media (max-width:359px){ .mbar{gap:8px; padding-inline:12px} .mbar .btn{font-size:15px; padding:0 8px} }
+  .mbar.is-on{opacity:1; transform:none; pointer-events:auto}
+  @media (min-width:1100px){ .mbar{display:none} }
+
+  /* hover motion: one vocabulary across the site (fill wipes in, arrows lead, things lift slightly). transform + opacity only, mouse/trackpad only */
+  @media (hover:hover) and (prefers-reduced-motion:no-preference){
+    /* buttons: the fill wipes in from the left and leaves to the right, button rises 2px */
+    .btn-cream::after, .btn-line::after, .btn-ink::after, .btn-edge::after{opacity:1; transform:scaleX(0); transform-origin:right center; transition:transform .55s var(--ease)}
+    .btn-line::after{opacity:.08} .btn-edge::after{opacity:.08}
+    .btn-cream:hover::after, .btn-line:hover::after, .btn-ink:hover::after, .btn-edge:hover::after{transform:scaleX(1); transform-origin:left center}
+    .btn:hover{transform:translateY(-2px)}
+    .btn:active, .btn-ink:active{transform:translateY(0) scale(.97)}
+
+    /* text links: arrows point where they lead */
+    .lnk:hover .arr:has(use[href="#i-down"]){transform:translateY(4px)}
+    .lnk:hover .arr:has(use[href="#i-ne"]), .stat-acc:hover svg{transform:translate(3px,-3px)}
+
+    /* header */
+    .logo-mark{transition:transform .5s var(--spring)}
+    .logo:hover .logo-mark{transform:rotate(-8deg) scale(1.06)}
+    .burger:not([aria-expanded="true"]):hover span:first-child{transform:translateY(-2px)}
+    .burger:not([aria-expanded="true"]):hover span:last-child{transform:translateY(2px)}
+    .mnav a.m{transition:transform .5s var(--spring), opacity .3s}
+    .mnav a.m:hover{transform:translateX(8px)}
+
+    /* FAQ: the plus/minus turns a quarter on hover */
+    .pm{transition:transform .6s var(--spring)}
+    details > summary:hover .pm{transform:rotate(90deg)}
+    details > summary:active .pm{transform:rotate(90deg) scale(.9)}
+
+    /* form */
+    .check input{transition:transform .5s var(--spring)}
+    .check:hover input{transform:scale(1.08)}
+    .check:active input{transform:scale(.94)}
+
+    /* footer */
+    .fcol a{display:inline-block; transition:color .3s, transform .5s var(--spring)}
+    .fcol a:hover{transform:translateX(4px)}
+    .fcol a:active{transform:translateX(4px) scale(.97)}
+    .ico svg{transition:transform .5s var(--spring)}
+    .ico:hover{transform:translateY(-3px)}
+    .ico:hover svg{transform:scale(1.12)}
+    .ico:active{transform:translateY(0) scale(.94)}
+  }
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<svg width="0" height="0" class="absolute" aria-hidden="true">
+  <symbol id="i-yes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.4 3.3 3.3L17.2 8.8" fill="none" stroke="#171513" stroke-width="2.2"/></symbol>
+  <symbol id="i-part" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 1.75a10.25 10.25 0 0 1 0 20.5z" fill="currentColor"/></symbol>
+  <symbol id="i-no" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.25" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".55"/><path d="M8 12h8" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-arr" viewBox="0 0 16 16"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-down" viewBox="0 0 16 16"><path d="M8 2v11M3.5 9 8 13.5 12.5 9" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-ne" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-star" viewBox="0 0 16 16"><path d="M8 1.2l1.9 4.3 4.7.4-3.6 3.1 1.1 4.6L8 11.2l-4.1 2.4 1.1-4.6L1.4 5.9l4.7-.4z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- HEADER -->
+<header class="hdr" id="hdr">
+  <div class="frame">
+    <a href="#top" class="logo" aria-label="LandPoint Legal, на початок сторінки">
+      <span class="logo-mark">LP</span>
+      <span>
+        <span class="logo-name block">LandPoint Legal</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Основна навігація">
+      <a href="#practices">Практики</a>
+      <a href="#clients">Для&nbsp;кого</a>
+      <a href="#cases">Кейси</a>
+      <a href="#process">Як працюємо</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Контакти</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="#contact" class="btn btn-cream hidden sm:inline-flex" data-topic="">Обговорити проєкт <svg class="arr"><use href="#i-arr"/></svg></a>
+      <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mnav"><span><span></span><span></span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Мобільне меню">
+  <a class="m" href="#practices">Практики</a>
+  <a class="m" href="#clients">Для&nbsp;кого</a>
+  <a class="m" href="#cases">Кейси</a>
+  <a class="m" href="#process">Як працюємо</a>
+  <a class="m" href="#faq">FAQ</a>
+  <a class="m" href="#contact">Контакти</a>
+  <div class="mt-8">
+    <div class="label">Телефон</div>
+    <a href="tel:+380000000000" class="block mt-1 text-xl">+380 (00) 000 00 00</a>
+  </div>
+  <a href="#contact" class="btn btn-cream mt-6 justify-center">Обговорити проєкт <svg class="arr"><use href="#i-arr"/></svg></a>
+</nav>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-img"><img src="images/hero.jpg" alt="Будівництво житлового комплексу в Києві з баштовими кранами" fetchpriority="high"></div>
+  <div class="frame">
+    <div class="hero-copy">
+      <h1 class="t-hero load d2">Юридичний супровід землі, будівництва та&nbsp;<em>інвестицій.</em></h1>
+      <p class="lead load d3">Перевірка ділянки перед&nbsp;купівлею, дозвіл на&nbsp;будівництво та&nbsp;захист прав на&nbsp;нерухомість. Київ і&nbsp;вся Україна.</p>
+      <div class="hero-ctas load d4">
+        <a href="#contact" class="btn btn-cream" data-topic="">Обговорити проєкт <svg class="arr"><use href="#i-arr"/></svg></a>
+        <a href="#practices" class="lnk">Наші практики <svg class="arr"><use href="#i-down"/></svg></a>
+      </div>
+    </div>
+    <a href="#contact" class="avail load d5" data-topic="">
+      <p class="eyebrow"><span class="dot"></span>Приймаємо звернення</p>
+      <p class="mt-3 text-[15px] font-medium flex items-center gap-2">Опишіть задачу, і&nbsp;ми підкажемо наступний крок <svg class="arr"><use href="#i-arr"/></svg></p>
+    </a>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" aria-label="Коротко про компанію">
+  <div class="frame">
+    <div class="grid4">
+      <div class="stat" data-reveal><div class="stat-n">6<small>напрямів</small></div><div class="stat-l">усі практики під&nbsp;одним дахом</div></div>
+      <div class="stat" data-reveal><div class="stat-n">СС1–СС3</div><div class="stat-l">об’єкти всіх класів наслідків</div></div>
+      <div class="stat" data-reveal><div class="stat-n">UA <small>/</small> EN</div><div class="stat-l">для&nbsp;інвесторів з&nbsp;України й&nbsp;світу</div></div>
+      <a href="#process" class="stat stat-acc" data-reveal><div class="stat-n">Від&nbsp;землі</div><div class="stat-l">до&nbsp;введення в&nbsp;експлуатацію</div><svg class="arr"><use href="#i-ne"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- PRACTICES -->
+<section class="sec" id="practices">
+  <div class="frame">
+    <div class="in pt-[var(--sec)] pb-[var(--sec)]">
+      <div class="sec-head">
+        <h2 class="t-2" data-reveal>Юридичні послуги <em>для&nbsp;землі й&nbsp;будівництва.</em></h2>
+        <p class="lead">Шість практик в&nbsp;одній команді: від&nbsp;вибору ділянки до&nbsp;введення об’єкта в&nbsp;експлуатацію.</p>
+      </div>
+      <div class="pgrid">
+        <article class="pcard" data-reveal>
+          <div class="pcard-img media"><img src="images/p1.jpg" alt="Каркас житлового будинку на етапі будівництва в Києві" loading="lazy"></div>
+          <div class="pcard-b">
+            <p class="pcard-n">01</p>
+            <h3 class="pcard-t">Будівництво та&nbsp;нерухомість</h3>
+            <ul class="ticks"><li>Містобудівні умови та&nbsp;обмеження (МУО)</li><li>Дозвіл на&nbsp;будівництво</li><li>Введення в&nbsp;експлуатацію</li></ul>
+            <a href="#contact" class="lnk pcard-l" data-topic="Будівництво та нерухомість">Обговорити <svg class="arr"><use href="#i-arr"/></svg></a>
+          </div>
+        </article>
+        <article class="pcard" data-reveal>
+          <div class="pcard-img media"><img src="images/p2.jpg" alt="Земельні ділянки під Києвом з висоти" loading="lazy"></div>
+          <div class="pcard-b">
+            <p class="pcard-n">02</p>
+            <h3 class="pcard-t">Земельне право</h3>
+            <ul class="ticks"><li>Перевірка земельної ділянки</li><li>Зміна цільового призначення</li><li>Оренда землі, сервітут, суперфіцій</li></ul>
+            <a href="#contact" class="lnk pcard-l" data-topic="Земельне право">Обговорити <svg class="arr"><use href="#i-arr"/></svg></a>
+          </div>
+        </article>
+        <article class="pcard" data-reveal>
+          <div class="pcard-img media"><img src="images/p3.jpg" alt="Сесійна зала місцевої ради" loading="lazy"></div>
+          <div class="pcard-b">
+            <p class="pcard-n">03</p>
+            <h3 class="pcard-t">GR та&nbsp;взаємодія з&nbsp;громадами</h3>
+            <ul class="ticks"><li>Погодження з&nbsp;органами влади</li><li>Рішення місцевих рад</li><li>Громадські слухання</li></ul>
+            <a href="#contact" class="lnk pcard-l" data-topic="GR та взаємодія з громадами">Обговорити <svg class="arr"><use href="#i-arr"/></svg></a>
+          </div>
+        </article>
+        <article class="pcard" data-reveal>
+          <div class="pcard-img media"><img src="images/p4.jpg" alt="Матеріали судової справи на столі юриста" loading="lazy"></div>
+          <div class="pcard-b">
+            <p class="pcard-n">04</p>
+            <h3 class="pcard-t">Судові спори</h3>
+            <ul class="ticks"><li>Земельні та&nbsp;будівельні спори</li><li>Захист права власності</li><li>Оскарження відмов і&nbsp;приписів</li></ul>
+            <a href="#contact" class="lnk pcard-l" data-topic="Судові спори">Обговорити <svg class="arr"><use href="#i-arr"/></svg></a>
+          </div>
+        </article>
+        <article class="pcard" data-reveal>
+          <div class="pcard-img media"><img src="images/p5.jpg" alt="Генплан забудови та кадастрова карта на столі переговорів" loading="lazy"></div>
+          <div class="pcard-b">
+            <p class="pcard-n">05</p>
+            <h3 class="pcard-t">Інвестиційні проєкти</h3>
+            <ul class="ticks"><li>Due diligence нерухомості</li><li>Структурування угод</li><li>Відновлення зупинених об’єктів</li></ul>
+            <a href="#contact" class="lnk pcard-l" data-topic="Інвестиційні проєкти">Обговорити <svg class="arr"><use href="#i-arr"/></svg></a>
+          </div>
+        </article>
+        <article class="pcard" data-reveal>
+          <div class="pcard-img media"><img src="images/p6.jpg" alt="Берег Десни поблизу Києва" loading="lazy"></div>
+          <div class="pcard-b">
+            <p class="pcard-n">06</p>
+            <h3 class="pcard-t">Екологічне право</h3>
+            <ul class="ticks"><li>Водоохоронні зони та&nbsp;ПЗФ</li><li>Оцінка впливу на&nbsp;довкілля (ОВД)</li><li>Екологічні дозволи</li></ul>
+            <a href="#contact" class="lnk pcard-l" data-topic="Екологічне право">Обговорити <svg class="arr"><use href="#i-arr"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA / TASKS -->
+<section class="sec" id="tasks">
+  <div class="frame">
+    <div class="in pt-[var(--sec)] pb-[clamp(40px,4vw,56px)]">
+      <h2 class="t-2 mt-6 max-w-[900px]" data-reveal>З&nbsp;яким завданням <em>ви звертаєтеся?</em></h2>
+    </div>
+    <div class="in"><div class="tasks" data-reveal>
+      <a href="#contact" class="task" data-topic="Земельне право" data-msg="Перевірити ділянку перед купівлею"><span class="task-top"><span class="tk-ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 13.5 14.5 7 29 12.5 17.5 19z"/><path d="M8.75 10.25 23.25 15.75" stroke-dasharray="1.5 2.6"/><circle class="k a" cx="19.5" cy="21.5" r="5.5"/><path class="a" d="m23.6 25.6 3.4 3.4"/></svg></span><span class="task-f"><svg class="arr"><use href="#i-ne"/></svg></span></span><span class="task-t">Перевірити ділянку перед&nbsp;купівлею</span></a>
+      <a href="#contact" class="task" data-topic="Земельне право" data-msg="Оформити чи поновити оренду землі"><span class="task-top"><span class="tk-ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4h11l6 6v18H7z"/><path d="M18 4v6h6"/><path d="M11 15h8M11 19h5"/><circle class="k" cx="23" cy="23" r="6.5" stroke="none"/><path class="a" d="M26.9 21.2a4.3 4.3 0 1 0 .3 3.4"/><path class="a" d="M27.4 17.6v3.8h-3.8"/></svg></span><span class="task-f"><svg class="arr"><use href="#i-ne"/></svg></span></span><span class="task-t">Оформити чи&nbsp;поновити оренду землі</span></a>
+      <a href="#contact" class="task" data-topic="Будівництво та нерухомість" data-msg="З’ясувати, що можна побудувати"><span class="task-top"><span class="tk-ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 28h26"/><path d="M5 28V14h9v14"/><path d="M8 18h3M8 22h3"/><path class="a" d="M17.5 28V7h9.5v21" stroke-dasharray="2.2 2.6"/></svg></span><span class="task-f"><svg class="arr"><use href="#i-ne"/></svg></span></span><span class="task-t">З’ясувати, що можна побудувати</span></a>
+      <a href="#contact" class="task" data-topic="Судові спори" data-msg="Розібратися з відмовою у видачі дозволу"><span class="task-top"><span class="tk-ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4h11l6 6v18H7z"/><path d="M18 4v6h6"/><path d="M11 14h8M11 18h5"/><circle class="k a" cx="23" cy="23" r="5.5"/><path class="a" d="m19.1 26.9 7.8-7.8"/></svg></span><span class="task-f"><svg class="arr"><use href="#i-ne"/></svg></span></span><span class="task-t">Розібратися з&nbsp;відмовою у&nbsp;видачі дозволу</span></a>
+      <a href="#contact" class="task" data-topic="Інвестиційні проєкти" data-msg="Відновити зупинений проєкт"><span class="task-top"><span class="tk-ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 28h9M9.5 28V4.5M4 8h23M9.5 4.5 27 8M24 8v4.5"/><path class="k a" d="M16 17.5v10.5l8.5-5.25z"/></svg></span><span class="task-f"><svg class="arr"><use href="#i-ne"/></svg></span></span><span class="task-t">Відновити зупинений проєкт</span></a>
+      <a href="#contact" class="task" data-topic="GR та взаємодія з громадами" data-msg="Врегулювати конфлікт із громадою або владою"><span class="task-top"><span class="tk-ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h15v10h-8.5L6.5 18.5V15H4z"/><path d="M7.5 8.5h8M7.5 11.5h5"/><path class="k a" d="M13 13h15v10h-2.5v4.5L20.5 23H13z"/><circle class="af" cx="17" cy="18" r="1.1"/><circle class="af" cx="20.5" cy="18" r="1.1"/><circle class="af" cx="24" cy="18" r="1.1"/></svg></span><span class="task-f"><svg class="arr"><use href="#i-ne"/></svg></span></span><span class="task-t">Врегулювати конфлікт із&nbsp;громадою або&nbsp;владою</span></a>
+      <a href="#contact" class="task" data-topic="Судові спори" data-msg="Захистити право власності"><span class="task-top"><span class="tk-ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 3.5 26.5 7.5V15c0 6.5-4.4 11.2-10.5 13.5C9.9 26.2 5.5 21.5 5.5 15V7.5z"/><path class="a" d="M11 17 16 12.5l5 4.5"/><path class="a" d="M12.5 15.8V22h7v-6.2"/></svg></span><span class="task-f"><svg class="arr"><use href="#i-ne"/></svg></span></span><span class="task-t">Захистити право власності</span></a>
+      <a href="#contact" class="task" data-topic="Інвестиційні проєкти" data-msg="Інвестувати в нерухомість в Україні"><span class="task-top"><span class="tk-ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 28h26"/><path d="M6 28V12h9v16"/><path d="M9 16h3M9 20h3M9 24h3"/><path d="M15 28v-9h7v9"/><path class="a" d="M18 14 27 5M21 5h6v6"/></svg></span><span class="task-f"><svg class="arr"><use href="#i-ne"/></svg></span></span><span class="task-t">Інвестувати в&nbsp;нерухомість в&nbsp;Україні</span></a>
+      <a href="#contact" class="task" data-topic="Екологічне право" data-msg="Перевірити екологічні обмеження"><span class="task-top"><span class="tk-ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 25.5C5.5 14.5 12.5 5.5 27 5c.5 14.5-7 21.5-20.5 20.5z"/><path class="a" d="M4 28 21 11M13.5 18.5h5.5M17 15v-4.5"/></svg></span><span class="task-f"><svg class="arr"><use href="#i-ne"/></svg></span></span><span class="task-t">Перевірити екологічні обмеження</span></a>
+    </div></div>
+    <div class="strip in">
+      <div class="cta" data-reveal>
+        <div class="cta-copy"><p class="cta-t">Не&nbsp;знайшли свою ситуацію?<br class="cta-br"> <em>Опишіть задачу,</em> і&nbsp;ми підкажемо, з&nbsp;чого почати.</p></div>
+        <div class="cta-acts">
+          <a href="#contact" class="btn btn-ink" data-topic="">Обговорити проєкт <svg class="arr"><use href="#i-arr"/></svg></a>
+          <a href="tel:+380000000000" class="btn btn-edge">Зателефонувати <svg class="arr"><use href="#i-arr"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BAND: geography -->
+<section class="band" aria-label="Географія роботи">
+  <div class="band-img"><img src="images/band.jpg" alt="Лівий берег Києва з висоти: житлові квартали, земельні ділянки та будівельні крани" loading="lazy"></div>
+  <div class="frame in band-in">
+    <p class="band-t" data-reveal>Працюємо в&nbsp;Києві <em>та&nbsp;по&nbsp;всій Україні.</em></p>
+    <p class="band-s" data-reveal>Київ і&nbsp;Київська область, онлайн по&nbsp;всій країні. Українською та&nbsp;англійською.</p>
+  </div>
+</section>
+
+<!-- WHO WE WORK FOR -->
+<section class="sec" id="clients">
+  <div class="frame">
+    <div class="in py-[var(--sec)]">
+      <div class="aud">
+        <div class="aud-img media" data-reveal><img src="images/aud.jpg" alt="Огляд земельної ділянки під забудову в Київській області" loading="lazy"></div>
+        <div class="aud-b">
+          <h2 class="t-2" data-reveal>Для&nbsp;тих, хто будує,<br><em>інвестує й&nbsp;володіє.</em></h2>
+          <p class="lead text-[var(--ink-2)] mt-6" data-reveal>Девелопери, інвестори, фонди та&nbsp;власники землі й&nbsp;нерухомості в&nbsp;Україні.</p>
+          <ul class="aud-list"><li>Девелопери</li><li>Інвестори та&nbsp;фонди</li><li>Власники землі</li><li>Промислові підприємства</li><li>ОСББ і&nbsp;кооперативи</li><li>Зупинені об’єкти</li></ul>
+          <div class="mt-8 flex flex-wrap gap-x-8 gap-y-4 items-center">
+            <a href="#contact" class="lnk" data-topic="">Обговорити ваш проєкт <svg class="arr"><use href="#i-arr"/></svg></a>
+            <span class="text-[16px] muted">We work in&nbsp;English.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section class="sec" id="cases">
+  <div class="frame">
+    <div class="in py-[var(--sec)]">
+      <div class="flex flex-wrap justify-between items-end gap-6">
+        <h2 class="t-2" data-reveal>Кейси <em>з&nbsp;практики.</em></h2>
+        <p class="text-[16px] muted max-w-[360px]">Дані клієнтів знеособлено.</p>
+      </div>
+      <div class="cases">
+        <article class="case" data-reveal>
+          <div class="media"><img src="images/c1.jpg" alt="Покинутий промисловий майданчик з висоти" loading="lazy"></div>
+          <div class="case-b">
+            <h3>Перевірка промислового майданчика до&nbsp;купівлі</h3>
+            <p class="d">4,5&nbsp;га під&nbsp;житлову забудову: виявили промислове призначення землі та&nbsp;санітарно-захисну зону.</p>
+            <div class="res"><div>Інвестор переглянув умови угоди.</div></div>
+          </div>
+        </article>
+        <article class="case" data-reveal>
+          <div class="media"><img src="images/c2.jpg" alt="Цегляні цехи підприємства поруч із новою дорогою" loading="lazy"></div>
+          <div class="case-b">
+            <h3>Реконструкція підприємства попри червоні лінії</h3>
+            <p class="d">Запроєктована магістраль перетинала ділянку. Разом із&nbsp;проєктувальниками довели помилку в&nbsp;даних.</p>
+            <div class="res"><div>Накладення усунено, отримано МУО.</div></div>
+          </div>
+        </article>
+        <article class="case" data-reveal>
+          <div class="media"><img src="images/c3.jpg" alt="Міський майданчик під редевелопмент у Києві" loading="lazy"></div>
+          <div class="case-b">
+            <h3>Консолідація ділянок для&nbsp;редевелопменту</h3>
+            <p class="d">Перевірили права продавців і&nbsp;домовилися з&nbsp;усіма власниками та&nbsp;кооперативами.</p>
+            <div class="res"><div>Викуп без&nbsp;судових спорів.</div></div>
+          </div>
+        </article>
+        <article class="case" data-reveal>
+          <div class="media"><img src="images/c4.jpg" alt="Огороджена земельна ділянка біля соснового лісу" loading="lazy"></div>
+          <div class="case-b">
+            <h3>Захист права власності на&nbsp;землю</h3>
+            <p class="d">Прокуратура вимагала витребувати 1,8&nbsp;га. Ми довели добросовісність набуття.</p>
+            <div class="res"><div>Три інстанції відмовили в&nbsp;позові.</div></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec proc" id="process">
+  <div class="frame">
+    <div class="in pt-[var(--sec)] pb-[var(--sec)]">
+      <div class="sec-head">
+        <h2 class="t-2" data-reveal>Шість кроків <em>без&nbsp;сюрпризів.</em></h2>
+        <p class="lead">На&nbsp;кожному етапі ви знаєте ризики, вартість і&nbsp;наступний крок.</p>
+      </div>
+      <ol class="psteps">
+        <li class="pstep" data-reveal><span class="pstep-n" data-n="01">01</span><h3 class="pstep-t">Знайомство</h3><p class="pstep-d">Уточнюємо вашу мету, погоджуємо конфіденційність і&nbsp;перелік документів.</p></li>
+        <li class="pstep" data-reveal><span class="pstep-n" data-n="02">02</span><h3 class="pstep-t">Аудит</h3><p class="pstep-d">Перевіряємо реєстри й&nbsp;кадастри та&nbsp;даємо письмовий висновок про&nbsp;ризики.</p></li>
+        <li class="pstep" data-reveal><span class="pstep-n" data-n="03">03</span><h3 class="pstep-t">Варіанти</h3><p class="pstep-d">Порівнюємо можливі шляхи за&nbsp;вартістю, строками й&nbsp;залежністю від&nbsp;третіх осіб.</p></li>
+        <li class="pstep" data-reveal><span class="pstep-n" data-n="04">04</span><h3 class="pstep-t">План</h3><p class="pstep-d">Погоджуємо етапи, бюджет, відповідальних і&nbsp;очікуваний результат.</p></li>
+        <li class="pstep" data-reveal><span class="pstep-n" data-n="05">05</span><h3 class="pstep-t">Супровід</h3><p class="pstep-d">Готуємо документи, ведемо переговори та&nbsp;регулярно звітуємо.</p></li>
+        <li class="pstep" data-reveal><span class="pstep-n" data-n="06">06</span><h3 class="pstep-t">Завершення</h3><p class="pstep-d">Передаємо документи й&nbsp;пояснюємо, що робити далі.</p></li>
+      </ol>
+      <div class="terms">
+        <div class="terms-in">
+          <h3 class="t-3" data-reveal>Умови <em>співпраці</em></h3>
+          <div data-reveal><p class="body">Формат, обсяг і&nbsp;вартість погоджуємо до&nbsp;початку роботи.</p>
+          <a href="#contact" class="lnk" data-topic="">Обговорити умови <svg class="arr"><use href="#i-arr"/></svg></a></div>
+        </div>
+        <div class="terms-grid">
+        <div class="term" data-reveal><span class="tk-ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h21v14H3z"/><path d="M10 24h7M13.5 19v5"/><path class="k a" d="M23.5 29s-5.5-5.3-5.5-9.8a5.5 5.5 0 0 1 11 0c0 4.5-5.5 9.8-5.5 9.8z"/><circle class="a" cx="23.5" cy="19.2" r="1.8"/></svg></span><h4 class="term-t">Зустрічі онлайн та&nbsp;особисто</h4><p>Київ, область і&nbsp;регіони України</p></div>
+        <div class="term" data-reveal><span class="tk-ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 11h24v16H4z"/><path d="M12 11V7h8v4"/><path d="M4 18.5h9M19 18.5h9"/><path class="a" d="M13 16h6v5.5h-6z"/></svg></span><h4 class="term-t">Від&nbsp;консультації до&nbsp;супроводу</h4><p>Разова консультація, супровід проєкту або&nbsp;абонемент</p></div>
+        <div class="term" data-reveal><span class="tk-ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h20v20H4z"/><path d="M4 12h20M9 4.5v5M19 4.5v5"/><path d="M8 17h4M8 21h3"/><circle class="k a" cx="23.5" cy="23.5" r="5.5"/><path class="a" d="m21 23.6 1.8 1.8 3.3-3.6"/></svg></span><h4 class="term-t">Прозора оплата без&nbsp;сюрпризів</h4><p>Погодинна, за&nbsp;етап або&nbsp;комбінована</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST: WHY -->
+<section class="sec" id="trust">
+  <div class="frame">
+    <div class="in pt-[var(--sec)]">
+      <h2 class="t-2" data-reveal>Чому <em>LandPoint Legal?</em></h2>
+    </div>
+    <div class="in"><div class="cmp-wrap">
+      <table class="cmp">
+        <thead>
+          <tr><th><span class="sr-only">Критерій</span></th><th class="me"><span class="me-h">LandPoint Legal</span></th><th>Класична фірма</th><th>Консультанти</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Досвід роботи з&nbsp;боку девелопера</td><td class="me" data-col="LandPoint Legal"><span class="mk mk-y"><svg aria-hidden="true"><use href="#i-yes"/></svg>Так</span></td><td data-col="Класична фірма"><span class="mk mk-n"><svg aria-hidden="true"><use href="#i-no"/></svg>Ні</span></td><td data-col="Консультанти"><span class="mk mk-p"><svg aria-hidden="true"><use href="#i-part"/></svg>Частково</span></td></tr>
+          <tr><td>Правовий аналіз і&nbsp;GR в&nbsp;одній команді</td><td class="me" data-col="LandPoint Legal"><span class="mk mk-y"><svg aria-hidden="true"><use href="#i-yes"/></svg>Так</span></td><td data-col="Класична фірма"><span class="mk mk-p"><svg aria-hidden="true"><use href="#i-part"/></svg>Частково</span></td><td data-col="Консультанти"><span class="mk mk-n"><svg aria-hidden="true"><use href="#i-no"/></svg>Ні</span></td></tr>
+          <tr><td>Перевірка ризиків до&nbsp;інвестування та&nbsp;порівняння сценаріїв</td><td class="me" data-col="LandPoint Legal"><span class="mk mk-y"><svg aria-hidden="true"><use href="#i-yes"/></svg>Так</span></td><td data-col="Класична фірма"><span class="mk mk-p"><svg aria-hidden="true"><use href="#i-part"/></svg>Частково</span></td><td data-col="Консультанти"><span class="mk mk-n"><svg aria-hidden="true"><use href="#i-no"/></svg>Ні</span></td></tr>
+          <tr><td>Супровід від&nbsp;перевірки землі до&nbsp;введення в&nbsp;експлуатацію, зокрема зупинених проєктів</td><td class="me" data-col="LandPoint Legal"><span class="mk mk-y"><svg aria-hidden="true"><use href="#i-yes"/></svg>Так</span></td><td data-col="Класична фірма"><span class="mk mk-n"><svg aria-hidden="true"><use href="#i-no"/></svg>Ні</span></td><td data-col="Консультанти"><span class="mk mk-n"><svg aria-hidden="true"><use href="#i-no"/></svg>Ні</span></td></tr>
+        </tbody>
+      </table>
+    </div></div>
+    <div class="strip in">
+      <div class="cta" data-reveal>
+        <div class="cta-copy"><p class="cta-t">Юристи та&nbsp;фахівці з&nbsp;девелопменту <em>в&nbsp;одній команді.</em></p></div>
+        <div class="cta-acts">
+          <a href="#contact" class="btn btn-ink" data-topic="">Обговорити проєкт <svg class="arr"><use href="#i-arr"/></svg></a>
+          <a href="#practices" class="btn btn-edge">Наші практики <svg class="arr"><use href="#i-arr"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST: TESTIMONIALS -->
+<section class="sec" id="reviews">
+  <div class="frame">
+    <div class="in pt-[var(--sec)]">
+      <h2 class="t-2" data-reveal>Що кажуть <em>клієнти.</em></h2>
+    </div>
+    <div class="in pb-[var(--sec)]">
+      <div class="tgrid">
+        <figure class="tst" data-reveal><div class="tst-h"><span class="ava" aria-hidden="true">Д</span><figcaption><div class="tst-n">Девелопер</div><div class="tst-r">Житловий комплекс, Київ</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>До&nbsp;угоди ми знали всі ризики ділянки й&nbsp;мали аргументи, щоб&nbsp;переглянути ціну.</p></figure>
+        <figure class="tst" data-reveal><div class="tst-h"><span class="ava" aria-hidden="true">І</span><figcaption><div class="tst-n">Іноземний інвестор</div><div class="tst-r">Інвестиційний фонд</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>Усе пояснили англійською й&nbsp;без&nbsp;зайвої юридичної мови. Зрозумілий план входу в&nbsp;проєкт.</p></figure>
+        <figure class="tst" data-reveal><div class="tst-h"><span class="ava" aria-hidden="true">Г</span><figcaption><div class="tst-n">Генеральний підрядник</div><div class="tst-r">Зупинене будівництво</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>Знайшли причину зупинки та&nbsp;дали чітку черговість дій. Роботи відновили.</p></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST: CLIENTS & PARTNERS -->
+<section class="sec" id="partners">
+  <div class="frame">
+    <div class="in py-[var(--sec)]">
+      <h2 class="t-2" data-reveal>Працюємо з&nbsp;тими, <em>хто будує Україну.</em></h2>
+      <div class="cp">
+        <div class="panel" data-reveal>
+          <div class="panel-h"><p class="label">Клієнти</p><p class="text-[15px] muted">Логотипи публікуємо лише за&nbsp;згодою клієнтів</p></div>
+          <div class="logos">
+            <div>Девелопери</div><div>Інвестиційні&nbsp;фонди</div><div>Аграрні&nbsp;підприємства</div><div>Логістичні&nbsp;оператори</div><div>Архітектурні&nbsp;бюро</div><div>Міжнародні&nbsp;організації</div>
+          </div>
+        </div>
+        <div class="panel" data-reveal>
+          <div class="panel-h"><p class="label">Партнер</p><p class="text-[15px] muted">Реалізація проєктів</p></div>
+          <div class="ugp-img media"><img src="images/ugp.jpg" alt="Офіс на будівельному майданчику з кресленнями та видом на кран" loading="lazy"></div>
+          <div class="ugp">
+            <p class="ugp-n">Ukraine Gateway Partners</p>
+            <p class="body text-[16px]">Реалізація інвестиційних проєктів: партнери, проєктування, підрядники, бюджет і&nbsp;строки. Юридична частина за&nbsp;нами.</p>
+            <a href="https://ugpua.com/" target="_blank" rel="noopener" class="lnk mt-auto">ugpua.com <svg class="arr"><use href="#i-ne"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq">
+  <div class="frame">
+    <div class="faq-g in">
+      <div class="faq-l">
+        <h2 class="t-2" data-reveal>Часті <em>запитання.</em></h2>
+        <p class="body mt-6 max-w-[380px]">Не&nbsp;знайшли відповіді? Поставте запитання у&nbsp;формі.</p>
+        <a href="#contact" class="lnk mt-4" data-topic="">Поставити запитання <svg class="arr"><use href="#i-arr"/></svg></a>
+        <div class="faq-img media" data-reveal><img src="images/faq.jpg" alt="Документи на земельну ділянку та кадастровий план" loading="lazy"></div>
+      </div>
+      <div class="fgroup">
+          <details name="faq"><summary>Як перевірити земельну ділянку перед&nbsp;купівлею?<span class="pm"></span></summary><p class="ans">Перевіряємо історію прав, обтяження, судові спори та&nbsp;містобудівні обмеження. Для&nbsp;старту достатньо кадастрового номера або&nbsp;адреси.</p></details>
+          <details name="faq"><summary>Що можна побудувати на&nbsp;моїй ділянці?<span class="pm"></span></summary><p class="ans">Зіставляємо задум із&nbsp;цільовим призначенням, МУО та&nbsp;обмеженнями й&nbsp;кажемо, що реально погодити.</p></details>
+          <details name="faq"><summary>Як змінити цільове призначення землі?<span class="pm"></span></summary><p class="ans">Готуємо документи та&nbsp;проєкт землеустрою, супроводжуємо рішення ради й&nbsp;державну реєстрацію.</p></details>
+          <details name="faq"><summary>Що робити, якщо&nbsp;будівництво зупинилося?<span class="pm"></span></summary><p class="ans">Встановлюємо причину зупинки та&nbsp;даємо покроковий план відновлення робіт.</p></details>
+          <details name="faq"><summary>Чи&nbsp;працюєте з&nbsp;іноземними інвесторами?<span class="pm"></span></summary><p class="ans">Так, англійською. Перевіряємо актив і&nbsp;пояснюємо, як оформити угоду та&nbsp;запустити проєкт в&nbsp;Україні.</p></details>
+          <details name="faq"><summary>Скільки коштують юридичні послуги?<span class="pm"></span></summary><p class="ans">Вартість погоджуємо до&nbsp;початку роботи: погодинно, за&nbsp;етап або&nbsp;комбіновано.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec contact" id="contact">
+  <div class="contact-bg"><img src="images/contact.jpg" alt="" loading="lazy"></div>
+  <div class="frame ct-g">
+    <div class="ct-l">
+      <div class="ct-sticky">
+        <h2 class="t-2" data-reveal>Розкажіть нам <em>про&nbsp;ваш проєкт.</em></h2>
+        <p class="lead mt-8 max-w-[470px]">Опишіть завдання, і&nbsp;ми зв’яжемося, щоб&nbsp;погодити наступний крок.</p>
+      </div>
+    </div>
+    <div class="ct-r">
+      <form id="form" novalidate>
+        <div class="row2">
+          <div class="fld" id="f-name"><label for="name">Ім’я</label><input id="name" name="name" type="text" placeholder="Як до вас звертатися" autocomplete="name" autocapitalize="words" spellcheck="false" minlength="2" maxlength="60" required aria-describedby="name-err"><p class="ferr" id="name-err" hidden>Вкажіть, будь ласка, ім’я.</p></div>
+          <div class="fld" id="f-contact"><label for="contact-field">Телефон</label><input id="contact-field" name="phone" type="tel" inputmode="tel" placeholder="+380 __ ___ __ __" autocomplete="tel" maxlength="20" required aria-describedby="phone-err"><p class="ferr" id="phone-err" hidden>Вкажіть телефон, щоб&nbsp;ми могли зателефонувати.</p></div>
+        </div>
+        <input type="hidden" id="topic" name="topic">
+        <div class="fld"><label for="msg">Що потрібно зробити? <i>(необов’язково)</i></label>
+          <div class="topic-chip" id="topic-chip" hidden><span>Тема: <b id="topic-name"></b></span><button type="button" id="topic-clear" aria-label="Прибрати тему"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+          <textarea id="msg" name="msg" rows="3" maxlength="1000" placeholder="Кілька слів про об’єкт чи задачу" aria-describedby="msg-cnt"></textarea>
+          <p class="cnt" id="msg-cnt" aria-live="polite"><span id="msg-n">0</span> / 1000</p>
+        </div>
+        <div class="hp" aria-hidden="true"><label for="company">Не заповнюйте це поле</label><input id="company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+        <label class="check"><input type="checkbox" id="consent" name="consent" required aria-describedby="consent-err"><span>Погоджуюся з&nbsp;<a href="#">політикою конфіденційності</a> та&nbsp;обробкою персональних даних.</span></label>
+        <p class="ferr" id="consent-err" hidden>Потрібна ваша згода, щоб&nbsp;ми могли відповісти.</p>
+        <p class="ferr" id="send-err" role="alert" hidden>Не&nbsp;вдалося надіслати запит. Перевірте з’єднання та&nbsp;спробуйте ще&nbsp;раз.</p>
+        <button type="submit" class="btn btn-cream mt-8" id="submit"><span class="btn-l">Надіслати запит</span> <svg class="arr"><use href="#i-arr"/></svg></button>
+        <p class="hint mt-5 max-w-[560px]">Надсилання форми не&nbsp;створює договірних відносин.</p>
+      </form>
+      <div class="ok" id="ok" role="status" aria-live="polite">
+        <p class="eyebrow"><span class="dot"></span>Запит надіслано</p>
+        <p class="t-3 mt-4">Дякуємо! Ваш запит отримано.</p>
+        <p class="body mt-3">Ми зв’яжемося з&nbsp;вами, щоб&nbsp;уточнити ситуацію та&nbsp;погодити наступний крок.</p>
+        <button type="button" class="btn btn-line mt-8" id="again">Надіслати ще&nbsp;один запит</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="frame in foot-in">
+    <div class="fgrid">
+      <div class="fbrand">
+        <a href="#top" class="logo">
+          <span class="logo-mark">LP</span>
+          <span class="foot-name">LandPoint Legal</span>
+        </a>
+        <p class="foot-lead">Юридичний супровід проєктів у&nbsp;сфері землі, будівництва та&nbsp;інвестицій.</p>
+        <div class="fsoc">
+        <a href="#" class="ico" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.75v5.7h-4v-5.05c0-1.2-.02-2.75-1.7-2.75-1.7 0-1.95 1.3-1.95 2.66v5.14h-4z"/></svg></a>
+        <a href="#" class="ico" aria-label="Telegram"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21.4 4.2 2.9 11.3c-1.3.5-1.3 1.2-.2 1.5l4.7 1.5 1.8 5.5c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.5c.3-1.3-.5-1.8-1.4-1.5zM8.3 14l9.2-5.8c.4-.3.8-.1.5.2l-7.6 6.9-.3 3.2z"/></svg></a>
+        <a href="#" class="ico" aria-label="WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+        </div>
+      </div>
+      <div class="fcol"><h4>Навігація</h4><ul><li><a href="#practices">Практики</a></li><li><a href="#clients">Для&nbsp;кого</a></li><li><a href="#cases">Кейси</a></li><li><a href="#process">Як працюємо</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Контакти</a></li></ul></div>
+      <div class="fcol"><h4>Практики</h4><ul><li><a href="#practices">Будівництво та&nbsp;нерухомість</a></li><li><a href="#practices">Земельне право</a></li><li><a href="#practices">GR та&nbsp;громади</a></li><li><a href="#practices">Судові спори</a></li><li><a href="#practices">Інвестиційні проєкти</a></li><li><a href="#practices">Екологічне право</a></li></ul></div>
+      <div class="fcol fcol-c"><h4>Контакти</h4><ul><li><a href="tel:+380000000000">+380 (00) 000 00 00</a></li><li><a href="mailto:hello@landpoint.legal">hello@landpoint.legal</a></li><li>Київ · онлайн по&nbsp;всій Україні</li></ul></div>
+    </div>
+    <p class="wordmark" aria-hidden="true">LandPoint</p>
+    <div class="fbar">
+      <span>© 2026 LandPoint Legal. Усі права захищено.</span>
+      <a href="#">Політика конфіденційності</a>
+      <a href="#">Умови використання</a>
+      <span class="r">Партнер: <a href="https://ugpua.com/" target="_blank" rel="noopener">Ukraine Gateway Partners</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" id="fab" aria-label="Швидкий зв’язок">
+  <a href="tel:+380000000000" class="btn btn-line">Зателефонувати</a>
+  <a href="#contact" class="btn btn-cream" data-topic="">Написати нам</a>
+</div>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+
+  /* header hide on scroll down */
+  const hdr = $('#hdr'); let lastY = 0;
+  const fab = $('#fab');
+  addEventListener('scroll', () => {
+    const y = scrollY;
+    const ct = document.getElementById('contact');
+    fab.classList.toggle('is-on', y > innerHeight * .9 && y + innerHeight < ct.offsetTop + 200);
+    lastY = y;
+  }, { passive: true });
+
+  /* mobile menu */
+  const burger = $('#burger'), mnav = $('#mnav');
+  const setMenu = open => { burger.setAttribute('aria-expanded', open); mnav.classList.toggle('is-open', open); document.body.classList.toggle('menu-open', open); document.body.style.overflow = open ? 'hidden' : ''; };
+  burger.addEventListener('click', () => setMenu(burger.getAttribute('aria-expanded') !== 'true'));
+  $$('#mnav a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+  /* reveal */
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  $$('[data-reveal]').forEach((el, i) => { el.style.transitionDelay = ((el.parentElement.querySelectorAll(':scope > [data-reveal]').length > 1 ? [...el.parentElement.children].indexOf(el) : 0) * 80) + 'ms'; io.observe(el); });
+
+  /* prefill topic */
+  const topic = $('#topic'), msg = $('#msg'), chip = $('#topic-chip');
+  const setTopic = (t) => { topic.value = t; $('#topic-name').textContent = t; chip.hidden = !t; };
+  $$('[data-topic]').forEach(a => a.addEventListener('click', () => {
+    if (a.dataset.topic) setTopic(a.dataset.topic);
+    if (a.dataset.msg && !msg.value) msg.value = a.dataset.msg + '. ';
+  }));
+  $('#topic-clear').addEventListener('click', () => { setTopic(''); msg.focus(); });
+
+  const nav = $$('.nav a');
+  const secSpy = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    nav.forEach(a => a.classList.toggle('is-active',  a.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-50% 0px -50% 0px' });
+  ['practices','clients','cases','process','faq','contact'].forEach(id => secSpy.observe($('#' + id)));
+  secSpy.observe($('.hero')); $('.hero').id = 'top-hero';
+  addEventListener('scroll', () => { if (scrollY < innerHeight * .5) nav.forEach(a => a.classList.remove('is-active')); }, { passive: true });
+
+
+  /* form */
+  const form = $('#form'), ok = $('#ok'), btn = $('#submit'), sendErr = $('#send-err');
+  const name = $('#name'), phone = $('#contact-field'), consent = $('#consent'), hp = $('#company');
+  const fName = $('#f-name'), fPhone = $('#f-contact'), cnt = $('#msg-n');
+  const MSG_MAX = 1000;
+
+  /* error state, also announced to screen readers via aria-invalid + aria-describedby */
+  const flag = (fld, text) => {
+    const inp = fld.querySelector('input'), err = fld.querySelector('.ferr');
+    if (text) err.textContent = text;
+    fld.classList.toggle('err', !!text); err.hidden = !text;
+    inp.setAttribute('aria-invalid', text ? 'true' : 'false');
+  };
+
+  /* keep the caret in place while we strip characters that do not belong */
+  const filter = (el, clean) => {
+    const v = el.value, pos = el.selectionStart ?? v.length;
+    const nv = clean(v); if (nv === v) return;
+    const before = clean(v.slice(0, pos)).length;
+    el.value = nv; try { el.setSelectionRange(before, before); } catch (_) {}
+  };
+
+  /* name: letters (any alphabet), spaces, apostrophes, hyphens, dots */
+  const cleanName = v => v.replace(/[^\p{L}\s'’ʼ`.\-]/gu, '').replace(/[`']/g, '’').replace(/\s{2,}/g, ' ').replace(/^\s+/, '').slice(0, 60);
+  const checkName = v => {
+    v = v.trim();
+    if (!v) return 'Вкажіть, будь ласка, ім’я.';
+    if ((v.match(/\p{L}/gu) || []).length < 2) return 'Ім’я має містити щонайменше 2 літери.';
+    if (!/^\p{L}[\p{L}\s’ʼ.\-]*$/u.test(v)) return 'Ім’я може містити лише літери, пробіл, апостроф і дефіс.';
+    return '';
+  };
+
+  /* phone: digits only, Ukrainian numbers formatted as +380 XX XXX XX XX, foreign numbers as +<country code> */
+  const digits = v => v.replace(/\D/g, '');
+  const toUA = d => d.startsWith('380') ? d : d.startsWith('80') ? '3' + d : d.startsWith('0') ? '38' + d : null;
+  const fmtUA = d => { // d starts with 380
+    const r = d.slice(3, 12), g = [r.slice(0, 2), r.slice(2, 5), r.slice(5, 7), r.slice(7, 9)].filter(Boolean);
+    return '+380' + (g.length ? ' ' + g.join(' ') : '');
+  };
+  /* while typing: '+' only at the start; +380… is grouped live (a stray 0 after +380 is dropped) */
+  const cleanPhone = v => {
+    const plus = v.trimStart().startsWith('+'); let d = digits(v);
+    if (plus && d.startsWith('3800')) d = '380' + d.slice(4);
+    if (plus && d.startsWith('380')) return fmtUA(d);
+    if (plus) return '+' + d.slice(0, 15);
+    return v.replace(/[^\d\s()\-]/g, '').replace(/^\s+/, '').slice(0, 20);
+  };
+  /* on leaving the field / submit: numbers without '+' are treated as Ukrainian (067…, 8067…, 67…) */
+  const fixPhone = v => {
+    const d = digits(v); if (!d) return '';
+    if (v.trim().startsWith('+')) return cleanPhone(v);
+    const ua = toUA(d) || (d.length === 9 ? '380' + d : null);
+    return ua ? fmtUA(ua) : v.trim();
+  };
+  const normPhone = v => '+' + digits(v); // e.g. +380671234567
+  const checkPhone = v => {
+    const d = digits(v);
+    if (!d) return 'Вкажіть телефон, щоб\u00A0ми могли зателефонувати.';
+    if (v.startsWith('+380')) {
+      if (d.length !== 12) return 'Номер має містити 9 цифр після +380.';
+      if (d[3] === '0') return 'Перевірте код оператора після +380.';
+      return '';
+    }
+    if (!v.startsWith('+')) return 'Вкажіть номер у\u00A0форматі +380\u00A0XX\u00A0XXX\u00A0XX\u00A0XX.';
+    if (d.length < 10 || d.length > 15 || d[0] === '0') return 'Перевірте номер телефону.';
+    return '';
+  };
+
+  /* message: plain text, no control characters, capped length with a live counter */
+  const msgEl = $('#msg');
+  const cleanMsg = v => v.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, '').replace(/\n{3,}/g, '\n\n').slice(0, MSG_MAX);
+  const count = () => { const n = msgEl.value.length; cnt.textContent = n; cnt.parentElement.classList.toggle('is-near', n > MSG_MAX * .9); };
+
+  /* live behaviour: filter while typing, check when leaving a field, clear errors as soon as input becomes valid */
+  name.addEventListener('input', () => { filter(name, cleanName); if (fName.classList.contains('err') && !checkName(name.value)) flag(fName, ''); });
+  name.addEventListener('blur', () => { name.value = name.value.trim().replace(/[\s\-’]+$/, ''); if (name.value) flag(fName, checkName(name.value)); });
+  phone.addEventListener('focus', () => { if (!phone.value) phone.value = '+380 '; });
+  phone.addEventListener('input', () => {
+    const atEnd = phone.selectionStart === phone.value.length;
+    filter(phone, cleanPhone);
+    if (atEnd) phone.setSelectionRange(phone.value.length, phone.value.length);
+    if (fPhone.classList.contains('err') && !checkPhone(phone.value)) flag(fPhone, '');
+  });
+  phone.addEventListener('blur', () => {
+    if (/^\+(380)?\s*$/.test(phone.value)) { phone.value = ''; return; }
+    phone.value = fixPhone(phone.value);
+    flag(fPhone, checkPhone(phone.value));
+  });
+  msgEl.addEventListener('input', () => { filter(msgEl, cleanMsg); count(); });
+  consent.addEventListener('change', () => { if (consent.checked) $('#consent-err').hidden = true; });
+
+  /* back to a clean, valid starting state */
+  const resetForm = () => {
+    form.reset(); setTopic('');
+    [fName, fPhone].forEach(f => flag(f, ''));
+    $('#consent-err').hidden = true; sendErr.hidden = true;
+    count(); btn.disabled = false; btn.removeAttribute('aria-busy');
+    $('.btn-l', btn).textContent = 'Надіслати запит';
+  };
+
+  /* TODO: connect to LandPoint Legal mail / CRM. Must resolve on success and reject on failure. */
+  const send = data => new Promise(res => setTimeout(res, 700));
+
+  let sending = false;
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (sending) return;
+    name.value = name.value.trim().replace(/\s+/g, ' ');
+    msgEl.value = msgEl.value.trim(); count();
+    phone.value = fixPhone(phone.value);
+    const eName = checkName(name.value), ePhone = checkPhone(phone.value);
+    flag(fName, eName); flag(fPhone, ePhone);
+    $('#consent-err').hidden = consent.checked; sendErr.hidden = true;
+    if (eName || ePhone || !consent.checked) { (eName ? name : ePhone ? phone : consent).focus(); return; }
+
+    const data = { name: name.value, phone: normPhone(phone.value), topic: topic.value, msg: msgEl.value };
+    sending = true; btn.disabled = true; btn.setAttribute('aria-busy', 'true'); $('.btn-l', btn).textContent = 'Надсилаємо…';
+    try {
+      if (!hp.value) await send(data); // bots fill the hidden field: pretend success, send nothing
+      resetForm();
+      form.hidden = true; ok.classList.add('is-on'); ok.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    } catch (_) {
+      btn.disabled = false; btn.removeAttribute('aria-busy'); $('.btn-l', btn).textContent = 'Надіслати запит';
+      sendErr.hidden = false; // keep what the visitor typed
+    } finally { sending = false; }
+  });
+
+  $('#again').addEventListener('click', () => { ok.classList.remove('is-on'); form.hidden = false; name.focus(); });
+  count();
+})();
+
+/* FAQ: only one answer open at a time (native via name="faq"; this covers older browsers) */
+document.querySelectorAll('details[name="faq"]').forEach(d => d.addEventListener('toggle', () => {
+  if (d.open) document.querySelectorAll('details[name="faq"][open]').forEach(o => { if (o !== d) o.open = false; });
+}));
+
+/* Comparison table: criteria slide in row by row, marks pop in (LandPoint first), each LandPoint check sends one ring */
+(() => {
+  const t = document.querySelector('.cmp'); if (!t || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  [...t.tBodies[0].rows].forEach((tr, r) => [...tr.cells].forEach((td, c) => {
+    const d = (r * 170 + (c ? 180 + (c - 1) * 110 : 0)) + 'ms';
+    td.style.setProperty('--d', d);
+    const mk = td.querySelector('.mk'); if (mk) mk.style.setProperty('--d', d);
+  }));
+  t.classList.add('anim');
+  new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { t.classList.add('is-in'); o.disconnect(); } }), { threshold: .3 }).observe(t);
+})();
+
+/* Process steps: light up as the visitor scrolls; steps in one row go in order (01 → 02 → 03) */
+(() => {
+  const steps = [...document.querySelectorAll('.pstep')]; if (!steps.length) return;
+  const setCols = () => {
+    let top = null, c = 0;
+    steps.forEach(st => { if (st.offsetTop !== top) { top = st.offsetTop; c = 0; } st.style.setProperty('--c', c++); });
+  };
+  let raf = 0;
+  const update = () => {
+    raf = 0;
+    const line = innerHeight * 0.7; let last = -1;
+    steps.forEach((st, i) => { const on = st.getBoundingClientRect().top < line; st.classList.toggle('is-on', on); if (on) last = i; });
+    steps.forEach((st, i) => st.classList.toggle('is-cur', i === last));
+  };
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+  addEventListener('resize', () => { setCols(); update(); });
+  setCols(); update();
+})();
+
+/* Footer wordmark: letter ink fills the content width exactly, edge to edge with the grid */
+(() => {
+  const w = document.querySelector('.wordmark'); if (!w) return;
+  const ctx = document.createElement('canvas').getContext('2d');
+  const fit = () => { const cs = getComputedStyle(w);
+    ctx.font = cs.fontWeight + ' 100px ' + cs.fontFamily; ctx.letterSpacing = '-3.5px';
+    const m = ctx.measureText(w.textContent), ink = m.actualBoundingBoxLeft + m.actualBoundingBoxRight;
+    if (!ink) return; const k = w.clientWidth / ink;
+    w.style.fontSize = (100 * k) + 'px'; w.style.transform = 'translateX(' + (m.actualBoundingBoxLeft * k) + 'px)'; };
+  fit(); document.fonts && document.fonts.ready.then(fit); addEventListener('resize', fit);
+})();
+/* Typography: no line may hold a single word.
+   Short words (prepositions, conjunctions, particles) are already tied to the next word
+   with no-break spaces in the markup. This pass looks at the real lines at the current
+   width: a lone last word is tied to the word before it; a lone word inside the text pulls
+   the previous word down. A change that would make text overflow its column is undone.
+   Re-runs on resize and when an FAQ answer opens. */
+(() => {
+  const SEL = 'h1, h2, h3, h4, p, li, summary, figcaption, td, dd, label, .task-t, .stat-l, .res > div, .tst-n, .tst-r, .fbar > span';
+  const changed = new Map();                       // text node -> original text
+
+  // words as runs of non-space characters, possibly spanning inline elements
+  const words = (el) => {
+    const list = []; let cur = null, gap = [];
+    const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    while (tw.nextNode()) {
+      const n = tw.currentNode;
+      if (n.parentElement.closest('svg, .sr-only, [aria-hidden="true"]')) continue;
+      const d = n.data;
+      for (let i = 0; i < d.length;) {
+        const space = /[ \t\n\r\u00A0]/.test(d[i]);
+        let j = i; while (j < d.length && /[ \t\n\r\u00A0]/.test(d[j]) === space) j++;
+        if (space) { if (cur) { cur = null; } gap.push({ n, s: i, e: j }); }
+        else {
+          if (!cur) { cur = { parts: [], gapBefore: gap }; list.push(cur); gap = []; }
+          cur.parts.push({ n, s: i, e: j });
+        }
+        i = j;
+      }
+    }
+    for (const w of list) {
+      const rects = [];
+      for (const p of w.parts) { const r = document.createRange(); r.setStart(p.n, p.s); r.setEnd(p.n, p.e); rects.push(...r.getClientRects()); }
+      w.rects = rects.filter(r => r.width);
+    }
+    return list.filter(w => w.rects.length);
+  };
+
+  const lines = (ws) => {
+    const out = [];
+    for (const w of ws) {
+      const r = w.rects[0], L = out[out.length - 1];
+      if (L && Math.abs(r.bottom - L.bottom) < r.height * 0.5) L.ws.push(w);
+      else out.push({ bottom: w.rects[w.rects.length - 1].bottom, ws: [w] });
+    }
+    return out;
+  };
+
+  // tie a gap: first whitespace char becomes a no-break space, the rest are removed
+  const tie = (gap) => {
+    const done = [];
+    gap.forEach((g, k) => {
+      if (!changed.has(g.n)) changed.set(g.n, g.n.data);
+      done.push([g.n, g.n.data]);
+    });
+    // edit from the last piece backwards so offsets stay valid
+    for (let k = gap.length - 1; k >= 0; k--) {
+      const g = gap[k], d = g.n.data;
+      g.n.data = d.slice(0, g.s) + (k === 0 ? '\u00A0' : '') + d.slice(g.e);
+    }
+    return () => done.forEach(([n, d]) => { n.data = d; });
+  };
+
+  const overflows = (el) => {
+    const b = el.getBoundingClientRect(), cs = getComputedStyle(el);
+    const right = b.right - parseFloat(cs.paddingRight) - parseFloat(cs.borderRightWidth) + 1;
+    if (words(el).some(w => w.rects.some(r => r.right > document.documentElement.clientWidth - 1))) return true;   // text past the screen edge
+    return words(el).some(w => w.rects.some(r => r.right > right));
+  };
+
+  const fix = (el) => {
+    for (let pass = 0; pass < 6; pass++) {
+      const ls = lines(words(el));
+      if (ls.length < 2) return;
+      let gap = null;
+      for (let k = ls.length - 1; k >= 0 && !gap; k--) {
+        if (ls[k].ws.length !== 1) continue;
+        const w = ls[k].ws[0];
+        if (k > 0) gap = w.gapBefore;                       // pull the previous word down
+        else { const nxt = ls[1].ws[0]; gap = nxt.gapBefore; } // first line: join the next word
+      }
+      if (!gap || !gap.length || gap.every(g => g.n.data.slice(g.s, g.e) === '\u00A0')) return;
+      const undo = tie(gap);
+      if (overflows(el)) { undo(); return; }
+    }
+  };
+
+  const run = (root = document) => {
+    root.querySelectorAll(SEL).forEach(el => {
+      if (el.closest('script, style, select, textarea, .wordmark, [aria-hidden="true"]')) return;
+      if (!el.getClientRects().length) return;
+      fix(el);
+    });
+  };
+  const reset = () => { changed.forEach((v, n) => { n.data = v; }); changed.clear(); };
+
+  const rerun = () => { reset(); run(); run(); };   // second pass: a fix can change a neighbour's width
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(rerun);
+  addEventListener('load', rerun);
+  if (document.fonts) document.fonts.addEventListener('loadingdone', rerun);
+  let t, lastW = innerWidth;
+  addEventListener('resize', () => {
+    if (innerWidth === lastW) return; lastW = innerWidth;
+    clearTimeout(t); t = setTimeout(rerun, 150);
+  });
+  document.querySelectorAll('details').forEach(d => d.addEventListener('toggle', () => { if (d.open) run(d); }));
+})();
+</script>
+</body>
+</html>
