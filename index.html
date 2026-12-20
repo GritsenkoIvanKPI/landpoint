@@ -626,7 +626,7 @@
     .ico{width:44px; height:44px}
     .fbar{font-size:15px; gap:0 24px}
     .fbar a{display:inline-block; padding-block:11px}
-    label.check{min-height:44px; align-items:center}
+    label.check{padding-block:9px; margin-top:19px}
   }
 
   .mbar{position:fixed; left:0; right:0; bottom:0; z-index:40; display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:12px 16px calc(12px + env(safe-area-inset-bottom)); background:#0e0d0cf0; backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-top:1px solid var(--line-2); opacity:0; transform:translateY(100%); pointer-events:none; transition:opacity .4s var(--ease), transform .6s var(--ease)}
@@ -639,6 +639,19 @@
   /* small phones, short screens, tablets */
   .mnav > *{flex-shrink:0}
   .check a{padding-block:8px}
+  /* phones: every button spans the column, edge to edge of the grid */
+  @media (max-width:639px){
+    .hero-ctas{flex-direction:column; align-items:stretch; gap:12px}
+    .hero-ctas .btn, .cta-acts .btn, #form .btn, .ok .btn{width:100%; justify-content:center}
+    .hero-ctas .lnk{justify-content:center; height:56px; border:1.5px solid #f2efe899; text-decoration:none}
+  }
+  /* phones: clients as a left-aligned list on the same edge as the panel header */
+  @media (max-width:639px){
+    .panel-h{flex-wrap:wrap; gap:4px 16px}
+    .logos div{display:flex; align-items:center; justify-content:flex-start; gap:12px; min-height:56px; padding:12px 24px; text-align:left; color:var(--ink)}
+    .logos div::before{content:""; flex:none; width:7px; height:7px; background:var(--accent)}
+  }
+  @media (max-width:359px){ .logos div{padding-inline:20px} }
   @media (max-width:399px){ .cta-acts .btn{padding-inline:20px} }
   @media (max-height:700px){ .mnav{padding-top:16px; gap:0} .mnav a.m{font-size:22px} }
   @media (max-width:359px){
