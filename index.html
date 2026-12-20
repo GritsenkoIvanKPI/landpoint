@@ -10,7 +10,7 @@
 <meta property="og:title" content="LandPoint Legal: юридичний супровід землі, будівництва та інвестицій">
 <meta property="og:description" content="Перевірка ділянки, дозволи на будівництво, земельні спори та due diligence нерухомості в Києві та по всій Україні.">
 <meta property="og:image" content="images/hero.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23f2efe8%27/%3E%3Ctext x=%2716%27 y=%2721%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2713%27 text-anchor=%27middle%27 fill=%27%23171513%27%3ELP%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23171513%27/%3E%3Cpath d=%27M6 6h5v15h15v5H6z%27 fill=%27%23f5f2eb%27/%3E%3Ccircle cx=%2720%27 cy=%2712%27 r=%275%27 fill=%27%23ff544f%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -90,7 +90,8 @@
   .hdr.is-hidden{transform:translateY(-100%)}
   .hdr .frame{height:100%; display:flex; align-items:center; justify-content:space-between; padding-inline:var(--pad)}
   .logo{display:flex; align-items:center; gap:12px}
-  .logo-mark{width:36px; height:36px; background:var(--ink); color:var(--bg-3); display:grid; place-items:center; font-weight:600; font-size:14px; letter-spacing:.02em}
+  .logo-mark{width:28px; height:28px; flex:none; fill:var(--ink); overflow:visible}
+  .logo-mark circle{fill:var(--accent); transform-box:fill-box; transform-origin:center}
   .logo-name{font-size:15px; line-height:1.15; font-weight:500}
   .logo-sub{font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-3); line-height:1.3}
   .nav{display:none; gap:28px}
@@ -221,7 +222,7 @@
   .pcard-img{aspect-ratio:16/9}
   .pcard-b{display:flex; flex-direction:column; flex:1; padding:24px 26px 26px}
   .pcard-n{font-size:15px; font-weight:600; color:var(--accent-text); letter-spacing:.04em}
-  .pcard-t{margin-top:6px; font-family:var(--serif); font-weight:600; font-size:clamp(23px, 2vw, 30px); line-height:1.15; color:var(--ink)}
+  .pcard-t{margin-top:8px; font-family:var(--sans); font-weight:500; font-size:clamp(20px, 1.55vw, 23px); line-height:1.3; letter-spacing:-0.01em; color:var(--ink)}
   .pcard-d{margin-top:12px; font-size:17px; line-height:1.6; color:var(--ink-2)}
   .ticks{margin-top:18px; padding-top:16px; border-top:1px solid var(--line); display:grid; gap:8px}
   .ticks li{display:flex; gap:12px; font-size:16px; line-height:1.5; color:var(--ink)}
@@ -253,7 +254,7 @@
   .pstep-d{margin-top:10px; font-size:17px; line-height:1.6; color:var(--ink-2)}
   @media (max-width:699px){ .pstep{display:grid; grid-template-columns:44px 1fr; align-items:center; gap:14px 16px; padding:22px 20px} .pstep-n{width:44px; height:44px} .pstep-t{margin-top:0; font-size:26px} .pstep-d{grid-column:1 / -1; margin-top:0} }
   .terms{margin-top:clamp(64px, 7vw, 96px)}
-  .terms-in{display:grid; gap:16px 64px; align-items:end}
+  .terms-in{display:grid; gap:16px 64px; align-items:first baseline}
   @media (min-width:1024px){ .terms-in{grid-template-columns:1.3fr 1fr} }
   .terms-in .body{color:var(--ink-2); max-width:520px}
   .terms-in .lnk{margin-top:4px}
@@ -451,10 +452,14 @@
   .tst-cta p.t-3{color:var(--ink); font-size:clamp(26px, 2.2vw, 32px)}
   .tst-cta:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
   .tst-cta:active{transform:scale(.99)}
-  .tst-h{display:flex; gap:12px; align-items:center}
-  .ava{width:48px; height:48px; display:grid; place-items:center; flex:none; background:var(--accent-cell); color:var(--accent); font-family:var(--sans); font-weight:500; font-size:18px}
+  .tst-h{display:flex; gap:18px; align-items:center}
+  .ava{width:88px; height:88px; flex:none; overflow:hidden; background:var(--accent-cell)}
+  .ava img{width:100%; height:100%; object-fit:cover; transition:transform .6s var(--spring)}
+  @media (hover:hover){ .tst:hover .ava img{transform:scale(1.06)} }
   .tst-n{font-size:17px; font-weight:500; line-height:1.3}
   .tst-r{font-size:15px; color:var(--ink-3); line-height:1.4}
+  @media (max-width:399px){ .ava{width:64px; height:64px} .tst-h{gap:10px} .tst-n{font-size:16px} }
+  @media (max-width:359px){ .tst{padding:20px} .ava{width:56px; height:56px} }
   .stars{display:flex; gap:4px; margin-top:20px; color:var(--accent)}
   .tst p{margin-top:16px; font-size:18px; line-height:1.65; color:var(--ink-2); font-weight:400}
 
@@ -490,28 +495,37 @@
   .aud-list li::before{content:""; flex:none; width:7px; height:7px; margin-top:8px; background:var(--accent)}
   /* partner photo, faq photo */
   .ugp-img{aspect-ratio:16/9}
-  .faq-img{margin-top:40px; aspect-ratio:4/3; max-width:420px}
+  /* the photo fills what is left of the column, so its bottom edge follows the last question as answers open */
+  .faq-img{margin-top:32px; flex:1 1 0; min-height:200px; width:100%; max-width:420px}
+  .faq-img img{position:absolute; inset:0; object-position:50% 60%}
   @media (max-width:1023px){ .faq-img{display:none} }
 
 
   /* FAQ */
   .faq-g{display:grid; gap:40px; padding-block:var(--sec)}
-  @media (min-width:1024px){ .faq-g{grid-template-columns:500px 1fr; gap:64px} .faq-l{position:sticky; top:132px; align-self:start} }
+  @media (min-width:1024px){ .faq-g{grid-template-columns:500px 1fr; gap:64px} .faq-l{display:flex; flex-direction:column; align-items:flex-start} }
   .fgroup + .fgroup{margin-top:48px}
   .fgroup > .label{padding-bottom:16px; border-bottom:1px solid var(--line-2); font-size:20px; color:var(--ink)}
   details{border-bottom:1px solid var(--line)}
-  details > summary{list-style:none; cursor:pointer; display:flex; gap:20px; align-items:flex-start; padding:22px 0; font-size:clamp(17px, 1.35vw, 20px); line-height:1.45; color:var(--ink); transition:opacity .3s}
+  details > summary{list-style:none; cursor:pointer; display:flex; gap:20px; align-items:center; padding:22px 0; font-size:clamp(17px, 1.35vw, 20px); line-height:1.45; color:var(--ink); transition:opacity .3s}
   details > summary::-webkit-details-marker{display:none}
   details > summary:hover{opacity:.8}
   details > summary:active{opacity:.6}
   summary .q-n{font-family:var(--sans); font-size:15px; font-weight:600; letter-spacing:.04em; color:var(--ink-3); min-width:26px; line-height:2.2}
   details[open] summary .q-n{color:var(--accent-text)}
-  .pm{margin-left:auto; flex:none; width:36px; height:36px; border:1.5px solid var(--line-3); position:relative; margin-top:1px}
+  .pm{margin-left:auto; flex:none; width:36px; height:36px; border:1.5px solid var(--line-3); position:relative}
   .pm::before, .pm::after{content:""; position:absolute; left:50%; top:50%; width:14px; height:2px; background:var(--ink); transform:translate(-50%,-50%); transition:transform .5s var(--spring)}
   .pm::after{transform:translate(-50%,-50%) rotate(90deg)}
   details[open] .pm::after{transform:translate(-50%,-50%) rotate(0deg)}
   .ans{padding:0 56px 26px 0; color:var(--ink-2); font-size:18px; font-weight:400; line-height:1.7; max-width:780px}
   details[open] .ans{animation:up .6s var(--ease)}
+  /* smooth open/close, the photo grows along with it; browsers without support just open instantly */
+  @supports (interpolate-size:allow-keywords){
+    .fgroup{interpolate-size:allow-keywords}
+    details::details-content{height:0; overflow:clip; transition:height .5s var(--ease), content-visibility .5s allow-discrete}
+    details[open]::details-content{height:auto}
+    @media (prefers-reduced-motion:reduce){ details::details-content{transition:none} }
+  }
   @media (max-width:639px){ .ans{padding-right:0} }
 
   /* contact */
@@ -570,7 +584,7 @@
   /* footer */
   .foot{background:var(--accent); color:var(--bg-3)}
   .foot .frame{border-color:transparent}
-  .foot .logo-mark{background:var(--bg-3); color:var(--accent); width:40px; height:40px}
+  .foot .logo-mark{width:34px; height:34px; fill:var(--bg-3)} .foot .logo-mark circle{fill:var(--ink)}
   .foot-name{font-family:var(--sans); font-weight:500; font-size:20px; line-height:1.1; letter-spacing:-0.01em}
   .foot-sub{font-size:11px; letter-spacing:.24em; text-transform:uppercase; margin-top:4px}
   .ico{width:36px; height:36px; display:grid; place-items:center; border:1px solid #17151340; color:var(--bg-3); transition:background-color .3s, color .3s, transform .5s var(--spring)}
@@ -632,8 +646,8 @@
     .lnk:hover .arr:has(use[href="#i-ne"]), .stat-acc:hover svg{transform:translate(3px,-3px)}
 
     /* header */
-    .logo-mark{transition:transform .5s var(--spring)}
-    .logo:hover .logo-mark{transform:rotate(-8deg) scale(1.06)}
+    .logo-mark circle{transition:transform .5s var(--spring)}
+    .logo:hover .logo-mark circle{transform:scale(1.2)}
     .burger:not([aria-expanded="true"]):hover span:first-child{transform:translateY(-2px)}
     .burger:not([aria-expanded="true"]):hover span:last-child{transform:translateY(2px)}
     .mnav a.m{transition:transform .5s var(--spring), opacity .3s}
@@ -677,7 +691,7 @@
 <header class="hdr" id="hdr">
   <div class="frame">
     <a href="#top" class="logo" aria-label="LandPoint Legal, на початок сторінки">
-      <span class="logo-mark">LP</span>
+      <svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 1h5v17h17v5H1z"/><circle cx="16" cy="8" r="5"/></svg>
       <span>
         <span class="logo-name block">LandPoint Legal</span>
       </span>
@@ -985,9 +999,9 @@
     </div>
     <div class="in pb-[var(--sec)]">
       <div class="tgrid">
-        <figure class="tst" data-reveal><div class="tst-h"><span class="ava" aria-hidden="true">Д</span><figcaption><div class="tst-n">Девелопер</div><div class="tst-r">Житловий комплекс, Київ</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>До&nbsp;угоди ми знали всі ризики ділянки й&nbsp;мали аргументи, щоб&nbsp;переглянути ціну.</p></figure>
-        <figure class="tst" data-reveal><div class="tst-h"><span class="ava" aria-hidden="true">І</span><figcaption><div class="tst-n">Іноземний інвестор</div><div class="tst-r">Інвестиційний фонд</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>Усе пояснили англійською й&nbsp;без&nbsp;зайвої юридичної мови. Зрозумілий план входу в&nbsp;проєкт.</p></figure>
-        <figure class="tst" data-reveal><div class="tst-h"><span class="ava" aria-hidden="true">Г</span><figcaption><div class="tst-n">Генеральний підрядник</div><div class="tst-r">Зупинене будівництво</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>Знайшли причину зупинки та&nbsp;дали чітку черговість дій. Роботи відновили.</p></figure>
+        <figure class="tst" data-reveal><div class="tst-h"><span class="ava"><img src="images/r1.jpg" width="600" height="600" alt="Новий житловий комплекс" loading="lazy"></span><figcaption><div class="tst-n">Девелопер</div><div class="tst-r">Житловий комплекс, Київ</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>До&nbsp;угоди ми знали всі ризики ділянки й&nbsp;мали аргументи, щоб&nbsp;переглянути ціну.</p></figure>
+        <figure class="tst" data-reveal><div class="tst-h"><span class="ava"><img src="images/r2.jpg" width="600" height="600" alt="Скляний фасад бізнес-центру" loading="lazy"></span><figcaption><div class="tst-n">Іноземний інвестор</div><div class="tst-r">Інвестиційний фонд</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>Усе пояснили англійською й&nbsp;без&nbsp;зайвої юридичної мови. Зрозумілий план входу в&nbsp;проєкт.</p></figure>
+        <figure class="tst" data-reveal><div class="tst-h"><span class="ava"><img src="images/r3.jpg" width="600" height="600" alt="Недобудований бетонний каркас будівлі" loading="lazy"></span><figcaption><div class="tst-n">Генеральний підрядник</div><div class="tst-r">Зупинене будівництво</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>Знайшли причину зупинки та&nbsp;дали чітку черговість дій. Роботи відновили.</p></figure>
       </div>
     </div>
   </div>
@@ -1087,7 +1101,7 @@
     <div class="fgrid">
       <div class="fbrand">
         <a href="#top" class="logo">
-          <span class="logo-mark">LP</span>
+          <svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 1h5v17h17v5H1z"/><circle cx="16" cy="8" r="5"/></svg>
           <span class="foot-name">LandPoint Legal</span>
         </a>
         <p class="foot-lead">Юридичний супровід проєктів у&nbsp;сфері землі, будівництва та&nbsp;інвестицій.</p>
