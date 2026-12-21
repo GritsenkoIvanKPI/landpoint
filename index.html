@@ -11,7 +11,7 @@
 <meta property="og:title" content="LandPoint Legal: юридичний супровід землі, будівництва та інвестицій">
 <meta property="og:description" content="Перевірка ділянки, дозволи на будівництво, земельні спори та due diligence нерухомості в Києві та по всій Україні.">
 <meta property="og:image" content="images/hero.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23171513%27/%3E%3Cpath d=%27M6 6h5v15h15v5H6z%27 fill=%27%23f5f2eb%27/%3E%3Ccircle cx=%2720%27 cy=%2712%27 r=%275%27 fill=%27%23cb8064%27/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23171513%27/%3E%3Cpath d=%27M6 6h5v15h15v5H6z%27 fill=%27%23f5f2eb%27/%3E%3Ccircle cx=%2720%27 cy=%2712%27 r=%275%27 fill=%27%23d98a69%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -22,7 +22,7 @@
     --bg:#302d2a; --bg-2:#292624; --bg-3:#221f1c; --bg-4:#292522; --bg-hero:#1b1917;
   --ink:#f5f2eb; --ink-2:#e6e1d7; --ink-3:#c6beb2; --ink-4:#b0a89c;
   --line:#f2efe826; --line-2:#f2efe838; --line-3:#f2efe85c;
-  --accent:#cb8064; --accent-2:#dd9a7f; --accent-3:#9c4c2e; --accent-tint:#cb80641f; --accent-cell:#38271f; --accent-text:#e4a68d;
+  --accent:#b05838; --mark:#d98a69; --accent-2:#e8a88c; --accent-3:#934426; --on-accent:#fff; --accent-tint:#d98a691f; --accent-cell:#38271f; --accent-text:#ecb29b;
   --green:#86c4a0; --field:#1b1917;
     --serif:'Cormorant Garamond', 'Times New Roman', serif;
     --sans:'Onest', system-ui, sans-serif;
@@ -34,7 +34,7 @@
   }
   html{scroll-behavior:smooth; scroll-padding-top:84px; overflow-x:clip}
   body{background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale}
-  ::selection{background:var(--accent); color:var(--bg-3)}
+  ::selection{background:var(--accent); color:var(--on-accent)}
   img{display:block; max-width:100%}
 
   /* grain */
@@ -66,12 +66,12 @@
   .btn .arr{transition:transform .5s var(--spring)}
   .btn:hover .arr{transform:translateX(4px)}
   .btn:active{transform:scale(.97)}
-  .btn:focus-visible, .lnk:focus-visible, .tab:focus-visible, .nav a:focus-visible, .task:focus-visible, summary:focus-visible, .ico:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+  .btn:focus-visible, .lnk:focus-visible, .tab:focus-visible, .nav a:focus-visible, .task:focus-visible, summary:focus-visible, .ico:focus-visible{outline:2px solid var(--mark); outline-offset:3px}
   .btn-cream{background:var(--ink); color:var(--bg-3);}
   .btn-cream::after{content:""; position:absolute; inset:0; z-index:-1; background:#fff; opacity:0; transition:opacity .3s var(--ease)}
   .btn-cream:hover::after{opacity:1}
-  .btn-coral{background:var(--accent); color:var(--bg-3)}
-  .btn-coral::after{content:""; position:absolute; inset:0; z-index:-1; background:var(--ink); opacity:0; transition:opacity .3s var(--ease)}
+  .btn-coral{background:var(--accent); color:var(--on-accent)}
+  .btn-coral::after{content:""; position:absolute; inset:0; z-index:-1; background:var(--accent-3); opacity:0; transition:opacity .3s var(--ease)}
   .btn-coral:hover::after{opacity:1}
   .btn.btn-coral:focus-visible{outline-color:var(--ink)}
   .btn-line{color:var(--ink); border:1.5px solid #f2efe899}
@@ -100,15 +100,18 @@
   /* header */
   .hdr{position:fixed; top:0; left:0; right:0; z-index:50; height:84px; background:#24211ecc; backdrop-filter:blur(18px) saturate(1.2); -webkit-backdrop-filter:blur(18px) saturate(1.2); border-bottom:1px solid var(--line); transition:transform .6s var(--ease)}
   .hdr.is-hidden{transform:translateY(-100%)}
+  .hdr .btn{background:transparent; color:#fff; border:1.5px solid #ffffffb3}
+  .hdr.is-past .btn{background:var(--accent); border-color:var(--accent)}
+  .hdr .btn::after{background:var(--accent-3)}
   .hdr .frame{height:100%; display:flex; align-items:center; justify-content:space-between; padding-inline:var(--pad)}
   .logo{display:flex; align-items:center; gap:12px}
   .logo-mark{width:28px; height:28px; flex:none; fill:var(--ink); overflow:visible}
-  .logo-mark circle{fill:var(--accent); transform-box:fill-box; transform-origin:center}
+  .logo-mark circle{fill:var(--mark); transform-box:fill-box; transform-origin:center}
   .logo-name{font-size:15px; line-height:1.15; font-weight:500}
   .logo-sub{font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-3); line-height:1.3}
   .nav{display:none; gap:28px}
   .nav a{font-size:17px; color:var(--ink-2); transition:opacity .3s var(--ease); position:relative}
-  .nav a::after{content:""; position:absolute; left:0; right:0; bottom:-6px; height:1px; background:var(--accent); transform:scaleX(0); transform-origin:left; transition:transform .5s var(--ease)}
+  .nav a::after{content:""; position:absolute; left:0; right:0; bottom:-6px; height:1px; background:var(--mark); transform:scaleX(0); transform-origin:left; transition:transform .5s var(--ease)}
   .nav a:hover{color:var(--ink)}
   .nav a:hover::after, .nav a.is-active::after{transform:scaleX(1)}
   .nav a.is-active{color:var(--ink)}
@@ -120,7 +123,7 @@
   .burger span+span{margin-top:6px}
   .burger[aria-expanded="true"] > span > span:first-child{transform:translateY(3.5px) rotate(45deg)}
   .burger[aria-expanded="true"] > span > span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
-  .burger:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+  .burger:focus-visible{outline:2px solid var(--mark); outline-offset:3px}
   .burger:active{transform:scale(.95)}
   @media (min-width:1100px){ .burger{display:none} }
   .mnav{position:fixed; inset:84px 0 0 0; z-index:49; background:var(--bg-hero); padding:32px 24px calc(32px + env(safe-area-inset-bottom)); display:flex; flex-direction:column; gap:6px; overflow-y:auto; overscroll-behavior:contain; opacity:0; transform:translateY(-12px); pointer-events:none; transition:opacity .4s var(--ease), transform .6s var(--ease)}
@@ -135,7 +138,7 @@
   @keyframes heroZoom{to{transform:scale(1)}}
   /* shade only where the text sits, the rest of the photo stays as shot */
   .hero-img::after{content:""; position:absolute; inset:0; z-index:2; background:
-      radial-gradient(82% 66% at 0% 92%, #1b1917f0 0%, #1b1917d6 55%, transparent 100%),
+      radial-gradient(92% 68% at 0% 90%, #1b1917f0 0%, #1b1917d9 62%, transparent 100%),
       linear-gradient(to top, #1b1917b3 0%, transparent 26%)}
   @media (max-width:767px){
     .hero-img{bottom:auto; height:66%}
@@ -147,7 +150,7 @@
   @media (min-width:1024px) and (max-width:1279px){ .hero .hero-copy p{max-width:480px} }
   .hero .frame{position:relative; z-index:3; min-height:100svh; display:flex; flex-direction:column; justify-content:flex-end; padding-top:130px; padding-bottom:clamp(40px, 6vw, 72px)}
   .hero-copy{padding-inline:var(--pad); max-width:1240px}
-  .rule{display:inline-block; width:48px; height:1px; background:var(--accent); vertical-align:middle; margin-right:12px}
+  .rule{display:inline-block; width:48px; height:1px; background:var(--mark); vertical-align:middle; margin-right:12px}
   .hero h1{margin-top:clamp(28px, 4vw, 52px)}
   .hero .lead{margin-top:clamp(24px, 3vw, 40px); max-width:640px}
   .hero-ctas{margin-top:clamp(32px, 3.5vw, 48px); display:flex; flex-wrap:wrap; gap:16px 32px; align-items:center}
@@ -172,11 +175,12 @@
   .stat-n{font-family:var(--serif); font-weight:500; font-size:clamp(34px, 3vw, 46px); line-height:1.1; letter-spacing:-0.01em}
   .stat-n small{font-size:.48em; color:var(--ink-2); margin-left:4px; letter-spacing:0}
   .stat-l{margin-top:6px; font-size:16px; color:var(--ink-2)}
-  .stat-acc{background:var(--accent-cell)}
-  .stat-acc .stat-n{color:var(--accent)}
-  .stat-acc svg{position:absolute; top:22px; right:22px; color:var(--accent); transition:transform .5s var(--spring)}
+  .stat-acc{background:var(--accent)}
+  .stat-acc .stat-l{color:var(--on-accent)}
+  .stat-acc .stat-n{color:var(--on-accent)}
+  .stat-acc svg{position:absolute; top:22px; right:22px; color:var(--on-accent); transition:transform .5s var(--spring)}
   .stat-acc:hover svg{transform:translate(3px,-3px)}
-  .stat-acc:focus-visible{outline:2px solid var(--accent); outline-offset:-2px}
+  .stat-acc:focus-visible{outline:2px solid var(--mark); outline-offset:-2px}
 
   /* section head */
   .shead{display:flex; justify-content:space-between; align-items:flex-start; gap:24px}
@@ -194,7 +198,7 @@
   .tabs::-webkit-scrollbar{display:none}
   @media (min-width:1024px){ .tabs{display:block; border-bottom:0; border-right:1px solid var(--line); overflow:visible} }
   .tab{display:flex; align-items:center; gap:14px; width:100%; text-align:left; padding:20px 28px; border-bottom:1px solid var(--line); color:var(--ink-2); font-size:18px; position:relative; flex:none; white-space:normal; min-height:64px; cursor:pointer; transition:color .3s}
-  .tab::before{content:""; position:absolute; left:-1px; top:0; bottom:0; width:2px; background:var(--accent); transform:scaleY(0); transition:transform .5s var(--ease)}
+  .tab::before{content:""; position:absolute; left:-1px; top:0; bottom:0; width:2px; background:var(--mark); transform:scaleY(0); transition:transform .5s var(--ease)}
   .tab .num{font-family:var(--sans); font-size:15px; font-weight:600; letter-spacing:.04em; color:var(--ink-3); min-width:20px; transition:color .3s}
   .tab .tarr{margin-left:auto; flex:none; color:var(--ink-3); transition:transform .5s var(--spring)}
   .tab:hover{color:var(--ink)}
@@ -242,7 +246,7 @@
   .pcard-d{margin-top:12px; font-size:17px; line-height:1.6; color:var(--ink-2)}
   .ticks{margin-top:18px; padding-top:16px; border-top:1px solid var(--line); display:grid; gap:8px}
   .ticks li{display:flex; gap:12px; font-size:16px; line-height:1.5; color:var(--ink)}
-  .ticks li::before{content:""; flex:none; width:7px; height:7px; margin-top:9px; background:var(--accent)}
+  .ticks li::before{content:""; flex:none; width:7px; height:7px; margin-top:9px; background:var(--mark)}
   .pcard-l{margin-top:auto; padding-top:20px; align-self:flex-start}
 
   /* process steps */
@@ -251,17 +255,17 @@
   @media (min-width:1150px){ .psteps{grid-template-columns:repeat(3,minmax(0,1fr))} }
   .pstep{--c:0; position:relative; isolation:isolate; padding:30px 28px 32px; border-right:1px solid var(--line-2); border-bottom:1px solid var(--line-2)}
   /* progress line drawn across the top of a reached step */
-  .pstep::before{content:""; position:absolute; left:-1px; right:-1px; top:-1px; height:2px; background:var(--accent); transform:scaleX(0); transform-origin:left; transition:transform .9s var(--ease) calc(var(--c) * 160ms)}
+  .pstep::before{content:""; position:absolute; left:-1px; right:-1px; top:-1px; height:2px; background:var(--mark); transform:scaleX(0); transform-origin:left; transition:transform .9s var(--ease) calc(var(--c) * 160ms)}
   /* soft glow on hover */
-  .pstep::after{content:""; position:absolute; inset:0; z-index:-1; background:radial-gradient(90% 80% at 0% 0%, #cb80641c, transparent 65%); opacity:0; transition:opacity .5s var(--ease)}
+  .pstep::after{content:""; position:absolute; inset:0; z-index:-1; background:radial-gradient(90% 80% at 0% 0%, #d98a691c, transparent 65%); opacity:0; transition:opacity .5s var(--ease)}
   .pstep.is-on::before{transform:scaleX(1)}
   .pstep:hover::after{opacity:1}
-  .pstep-n{position:relative; display:grid; place-items:center; width:52px; height:52px; border:1.5px solid var(--accent); color:var(--accent-text); font-size:18px; font-weight:600; letter-spacing:.02em; transition:transform .6s var(--spring)}
+  .pstep-n{position:relative; display:grid; place-items:center; width:52px; height:52px; border:1.5px solid var(--mark); color:var(--on-accent); font-size:18px; font-weight:600; letter-spacing:.02em; transition:transform .6s var(--spring)}
   /* filled state: coral square with dark number fades and scales in over the outline */
-  .pstep-n::after{content:attr(data-n); position:absolute; inset:-1.5px; display:grid; place-items:center; background:var(--accent); color:var(--bg-3); opacity:0; transform:scale(.55); transition:opacity .5s var(--ease) calc(var(--c) * 160ms + 120ms), transform .7s var(--spring) calc(var(--c) * 160ms + 120ms)}
+  .pstep-n::after{content:attr(data-n); position:absolute; inset:-1.5px; display:grid; place-items:center; background:var(--accent); color:var(--on-accent); opacity:0; transform:scale(.55); transition:opacity .5s var(--ease) calc(var(--c) * 160ms + 120ms), transform .7s var(--spring) calc(var(--c) * 160ms + 120ms)}
   .pstep.is-on .pstep-n::after{opacity:1; transform:none}
   /* "you are here": pulsing ring around the furthest reached step */
-  .pstep-n::before{content:""; position:absolute; inset:-1.5px; border:1.5px solid var(--accent); opacity:0; pointer-events:none}
+  .pstep-n::before{content:""; position:absolute; inset:-1.5px; border:1.5px solid var(--mark); opacity:0; pointer-events:none}
   .pstep.is-cur .pstep-n::before{animation:pulse-ring 2.4s var(--ease) infinite; animation-delay:calc(var(--c) * 160ms + 700ms)}
   @keyframes pulse-ring{0%{opacity:.7; transform:scale(1)} 70%, 100%{opacity:0; transform:scale(1.55)}}
   .pstep:hover .pstep-n{transform:translateY(-4px)}
@@ -277,7 +281,7 @@
   .terms-grid{display:grid; margin-top:clamp(32px, 3.5vw, 48px); border-top:1px solid var(--line-2); border-left:1px solid var(--line-2); grid-template-columns:minmax(0,1fr)}
   @media (min-width:1150px){ .terms-grid{grid-template-columns:repeat(3,minmax(0,1fr))} }
   .term{position:relative; isolation:isolate; padding:30px 28px 32px; border-right:1px solid var(--line-2); border-bottom:1px solid var(--line-2)}
-  .term::after{content:""; position:absolute; inset:0; z-index:-1; background:radial-gradient(90% 80% at 0% 0%, #cb80641f, transparent 65%); opacity:0; transition:opacity .5s var(--ease)}
+  .term::after{content:""; position:absolute; inset:0; z-index:-1; background:radial-gradient(90% 80% at 0% 0%, #d98a691f, transparent 65%); opacity:0; transition:opacity .5s var(--ease)}
   .term:hover::after{opacity:1}
   @media (min-width:640px) and (max-width:1149px){ .term{display:grid; grid-template-columns:60px minmax(0,1fr); column-gap:24px; align-items:center} .term .tk-ic{grid-row:1 / 3} .term-t{margin-top:0} }
   .term .tk-ic{width:60px; height:60px}
@@ -295,20 +299,20 @@
   @media (min-width:640px) and (max-width:1199px){ .task:last-child:nth-child(odd){grid-column:1 / -1} }
   @media (min-width:1200px){ .tasks{grid-template-columns:repeat(3,minmax(0,1fr))} }
   .task{display:flex; flex-direction:column; justify-content:space-between; gap:36px; min-height:236px; padding:28px 28px 30px; border-bottom:1px solid var(--line-2); border-right:1px solid var(--line-2); position:relative; isolation:isolate; text-align:left; cursor:pointer}
-  .task::before{content:""; position:absolute; inset:0; z-index:-1; background:radial-gradient(120% 90% at 0% 0%, #cb80641f, transparent 60%), var(--accent-cell); opacity:0; transition:opacity .45s var(--ease)}
+  .task::before{content:""; position:absolute; inset:0; z-index:-1; background:radial-gradient(120% 90% at 0% 0%, #d98a691f, transparent 60%), var(--accent-cell); opacity:0; transition:opacity .45s var(--ease)}
   .task:hover::before, .task:focus-visible::before{opacity:1}
   .task:active{opacity:.8}
   .task-top{display:flex; justify-content:space-between; align-items:flex-start}
-  .tk-ic{--tile:var(--bg-4); position:relative; display:grid; place-items:center; width:76px; height:76px; flex:none; background:var(--tile); border:1px solid var(--line-3); color:var(--ink-2);}
-  .tk-ic::after{content:""; position:absolute; inset:-1px; border:1px solid var(--accent); opacity:0; transition:opacity .4s var(--ease)}
+  .tk-ic{--tile:var(--accent); position:relative; display:grid; place-items:center; width:76px; height:76px; flex:none; background:var(--tile); color:var(--on-accent);}
+  .tk-ic::after{content:""; position:absolute; inset:-4px; border:1.5px solid var(--mark); opacity:0; transition:opacity .4s var(--ease)}
   .tk-ic svg{width:48px; height:48px; overflow:visible; transition:transform .6s var(--spring)}
-  .tk-ic .a{stroke:var(--accent)}
-  .tk-ic .af{fill:var(--accent); stroke:none}
+  .tk-ic .a{stroke:var(--on-accent)}
+  .tk-ic .af{fill:var(--on-accent); stroke:none}
   .tk-ic .k{fill:var(--tile)}
   .task:hover .tk-ic::after, .task:focus-visible .tk-ic::after{opacity:1}
   .task:hover .tk-ic svg, .task:focus-visible .tk-ic svg{transform:translateY(-3px) scale(1.06)}
   .task-t{font-family:var(--sans); font-size:clamp(18px, 1.4vw, 20px); font-weight:500; line-height:1.4; letter-spacing:-0.005em; color:var(--ink)}
-  .task-f{display:grid; place-items:center; width:40px; height:40px; flex:none; border:1px solid var(--line-2); color:var(--ink-3); transition:transform .5s var(--spring)}
+  .task-f{display:grid; place-items:center; width:40px; height:40px; flex:none; border:1px solid var(--line-3); color:var(--ink); transition:transform .5s var(--spring)}
   .task-f svg{transition:transform .5s var(--spring)}
   .task:hover .task-f{transform:translate(2px,-2px)}
   .task:hover .task-f svg{transform:translate(2px,-2px)}
@@ -331,8 +335,8 @@
   .cta-acts{display:flex; flex-wrap:wrap; gap:12px}
   @media (min-width:1100px){ .cta{grid-template-columns:minmax(0,1fr) auto; gap:48px} .cta-acts{flex-direction:column; align-items:stretch} .cta-acts .btn{justify-content:space-between} }
   @media (max-width:639px){ .cta-acts{flex-direction:column; align-items:stretch} .cta-acts .btn{justify-content:center} }
-  .btn-ink{background:#171513; color:var(--ink); height:64px; padding:0 32px; font-size:18px}
-  .btn-ink .arr{color:var(--accent)}
+  .btn-ink{background:var(--accent); color:var(--on-accent); height:64px; padding:0 32px; font-size:18px}
+  .btn-ink .arr{color:var(--on-accent)}
   .btn-ink::after{content:""; position:absolute; inset:0; z-index:-1; background:var(--accent-3); opacity:0; transition:opacity .3s var(--ease)}
   .btn-ink:hover::after{opacity:1}
   .btn-ink:hover .arr{color:var(--ink)}
@@ -364,7 +368,7 @@
   .case p.d{margin-top:12px; font-size:16px; line-height:1.65; color:var(--ink-2)}
   .case .res{margin-top:auto; padding-top:18px}
   .case .res div{border-top:1px solid var(--line); padding-top:14px; font-size:16px; font-weight:500; color:var(--ink); line-height:1.5; display:flex; gap:10px}
-  .case .res div::before{content:""; flex:none; width:6px; height:6px; margin-top:7px; background:var(--accent)}
+  .case .res div::before{content:""; flex:none; width:6px; height:6px; margin-top:7px; background:var(--mark)}
 
   /* process */
   .proc{background:var(--bg-2)}
@@ -372,18 +376,18 @@
   @media (min-width:1024px){ .proc-g{grid-template-columns:588px 1fr} }
   .proc-l{padding:var(--sec) var(--pad) 48px}
   @media (min-width:1024px){ .proc-l{border-right:1px solid var(--line)} .proc-sticky{position:sticky; top:132px} }
-  .idx{margin-top:40px; border-left:2px solid var(--accent); padding-left:16px; display:none}
+  .idx{margin-top:40px; border-left:2px solid var(--mark); padding-left:16px; display:none}
   @media (min-width:1024px){ .idx{display:block} }
   .idx a{display:block; padding:9px 0; font-size:14px; letter-spacing:.06em; text-transform:uppercase; font-weight:500; color:var(--ink-3); transition:color .3s}
   .idx a.is-done{color:var(--ink-2)}
   .idx a.is-active{color:var(--accent-text)}
   .idx a:hover{color:var(--ink)}
-  .idx a:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+  .idx a:focus-visible{outline:2px solid var(--mark); outline-offset:3px}
   .step{padding:clamp(44px, 5vw, 72px) var(--pad); border-bottom:1px solid var(--line)}
   .step:first-child{padding-top:var(--sec)}
   .step:last-child{border-bottom:0}
     .step-n{display:flex; align-items:center; gap:14px; font-family:var(--sans); font-weight:300; letter-spacing:-0.02em; font-size:clamp(40px, 3.6vw, 52px); line-height:1}
-  .step-n::before{content:""; width:8px; height:8px; background:var(--accent)}
+  .step-n::before{content:""; width:8px; height:8px; background:var(--mark)}
   .step h3{margin-top:28px}
   .step .eyebrow{margin-top:18px}
   .step .body{margin-top:16px; max-width:660px}
@@ -405,11 +409,11 @@
   .cmp th:first-child, .cmp td:first-child{text-align:left; width:40%}
   .cmp td:first-child{font-size:clamp(16px, 1.3vw, 20px); color:var(--ink); font-weight:400; line-height:1.5}
   .cmp td{text-align:center}
-  .cmp .me{background:var(--accent-cell); box-shadow:inset 1px 0 0 var(--accent), inset -1px 0 0 var(--accent); width:20%}
-  .cmp thead .me{box-shadow:inset 1px 0 0 var(--accent), inset -1px 0 0 var(--accent), inset 0 1px 0 var(--accent)}
-  .cmp tbody tr:last-child .me{box-shadow:inset 1px 0 0 var(--accent), inset -1px 0 0 var(--accent), inset 0 -1px 0 var(--accent)}
+  .cmp .me{background:var(--accent); box-shadow:none; width:20%}
+  .cmp thead .me{box-shadow:none}
+  .cmp tbody tr:last-child .me{box-shadow:none}
   @media (min-width:768px) and (max-width:1023px){ .cmp th, .cmp td{padding:22px 12px} .cmp th:first-child, .cmp td:first-child{width:34%} .cmp .me-h{font-size:22px} .mk{font-size:16px; gap:8px} }
-  .cmp .me-h{font-family:var(--serif); font-weight:600; font-size:28px; color:var(--accent)}
+  .cmp .me-h{font-family:var(--serif); font-weight:600; font-size:28px; color:var(--on-accent)}
   @media (max-width:767px){
     .cmp-wrap{overflow:visible}
     .cmp, .cmp tbody, .cmp tr, .cmp td{display:block; width:auto; min-width:0}
@@ -422,10 +426,10 @@
     .cmp td:last-child{border-bottom:0}
     .cmp td[data-col]{display:flex; justify-content:space-between; align-items:center; gap:16px}
     .cmp td[data-col]::before{content:attr(data-col); font-size:16px; color:var(--ink-2)}
-    .cmp td.me{width:auto; background:var(--accent-cell); box-shadow:none}
+    .cmp td.me{width:auto; background:var(--accent); box-shadow:none}
     .cmp td[data-col]::before{white-space:nowrap}
     .cmp tbody tr:last-child .me{box-shadow:none}
-    .cmp td.me::before{color:var(--accent-text); font-weight:600}
+    .cmp td.me::before{color:var(--on-accent); font-weight:600}
   }
   /* comparison: animated reveal + hover */
   .cmp tbody td{position:relative}
@@ -436,7 +440,7 @@
   .cmp .mk svg{transition:transform .5s var(--spring)}
   .cmp tbody tr:hover .mk svg{transform:scale(1.14)}
   .cmp .me .mk{position:relative}
-  .cmp .me .mk::after{content:""; position:absolute; left:0; top:50%; width:24px; height:24px; margin-top:-12px; border:1.5px solid var(--accent); border-radius:50%; opacity:0; pointer-events:none}
+  .cmp .me .mk::after{content:""; position:absolute; left:0; top:50%; width:24px; height:24px; margin-top:-12px; border:1.5px solid var(--on-accent); border-radius:50%; opacity:0; pointer-events:none}
   .cmp.anim tbody td:first-child{opacity:0; transform:translateX(-16px)}
   .cmp.anim .mk{opacity:0; transform:translateY(10px)}
   .cmp.anim .mk svg{transform:scale(.2) rotate(-30deg)}
@@ -452,7 +456,7 @@
   .mk{display:inline-flex; align-items:center; gap:10px; font-size:17px; font-weight:500; line-height:1; white-space:nowrap}
   .mk svg{width:24px; height:24px; flex:none}
   .mk-y{color:var(--ink)} .mk-y svg{color:var(--ink)}
-  .cmp .me .mk-y{color:var(--accent-text); font-weight:600} .cmp .me .mk-y svg{color:var(--accent)}
+  .cmp .me .mk-y{color:var(--on-accent); font-weight:600} .cmp .me .mk-y svg{color:var(--on-accent)}
   .mk-p{color:var(--ink-2)} .mk-p svg{color:var(--ink-3)}
   .mk-n{color:var(--ink-3)}
 
@@ -462,9 +466,9 @@
   @media (min-width:1200px){ .tgrid{grid-template-columns:repeat(3,minmax(0,1fr))} }
   .tst{padding:28px; border:1px solid var(--line); background:var(--bg-3); transition:transform .6s var(--spring)}
   .tst:hover{transform:translateY(-6px)}
-  .tst-cta{display:flex; flex-direction:column; justify-content:center; background:var(--accent-cell); border-color:#cb806466}
+  .tst-cta{display:flex; flex-direction:column; justify-content:center; background:var(--accent-cell); border-color:#d98a6966}
   .tst-cta p.t-3{color:var(--ink); font-size:clamp(26px, 2.2vw, 32px)}
-  .tst-cta:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+  .tst-cta:focus-visible{outline:2px solid var(--mark); outline-offset:3px}
   .tst-cta:active{transform:scale(.99)}
   .tst-h{display:flex; gap:18px; align-items:center}
   .ava{width:88px; height:88px; flex:none; overflow:hidden; background:var(--accent-cell)}
@@ -474,7 +478,7 @@
   .tst-r{font-size:15px; color:var(--ink-3); line-height:1.4}
   @media (max-width:399px){ .ava{width:64px; height:64px} .tst-h{gap:10px} .tst-n{font-size:16px} }
   @media (max-width:359px){ .tst{padding:20px} .ava{width:56px; height:56px} }
-  .stars{display:flex; gap:4px; margin-top:20px; color:var(--accent)}
+  .stars{display:flex; gap:4px; margin-top:20px; color:var(--mark)}
   .tst p{margin-top:16px; font-size:18px; line-height:1.65; color:var(--ink-2); font-weight:400}
 
   /* clients & partners */
@@ -505,7 +509,7 @@
   .aud-list{margin-top:28px; display:grid; grid-template-columns:minmax(0,1fr); border-top:1px solid var(--line)}
   @media (min-width:640px) and (max-width:1023px), (min-width:1280px){ .aud-list{grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:32px} }
   .aud-list li{display:flex; gap:12px; padding:16px 0; border-bottom:1px solid var(--line); font-size:17px; line-height:1.45; color:var(--ink)}
-  .aud-list li::before{content:""; flex:none; width:7px; height:7px; margin-top:8px; background:var(--accent)}
+  .aud-list li::before{content:""; flex:none; width:7px; height:7px; margin-top:8px; background:var(--mark)}
   /* partner photo, faq photo */
   .ugp-img{aspect-ratio:16/9}
   /* the photo fills what is left of the column, so its bottom edge follows the last question as answers open */
@@ -526,8 +530,8 @@
   details > summary:active{opacity:.6}
   summary .q-n{font-family:var(--sans); font-size:15px; font-weight:600; letter-spacing:.04em; color:var(--ink-3); min-width:26px; line-height:2.2}
   details[open] summary .q-n{color:var(--accent-text)}
-  .pm{margin-left:auto; flex:none; width:36px; height:36px; border:1.5px solid var(--line-3); position:relative}
-  .pm::before, .pm::after{content:""; position:absolute; left:50%; top:50%; width:14px; height:2px; background:var(--ink); transform:translate(-50%,-50%); transition:transform .5s var(--spring)}
+  .pm{margin-left:auto; flex:none; width:36px; height:36px; background:var(--accent); position:relative}
+  .pm::before, .pm::after{content:""; position:absolute; left:50%; top:50%; width:14px; height:2px; background:var(--on-accent); transform:translate(-50%,-50%); transition:transform .5s var(--spring)}
   .pm::after{transform:translate(-50%,-50%) rotate(90deg)}
   details[open] .pm::after{transform:translate(-50%,-50%) rotate(0deg)}
   .ans{padding:0 56px 26px 0; color:var(--ink-2); font-size:18px; font-weight:400; line-height:1.7; max-width:780px}
@@ -558,7 +562,7 @@
   .fld label b{color:var(--accent-text); font-weight:600}
   .fld input, .fld select, .fld textarea{width:100%; min-height:56px; background:var(--field); border:1.5px solid var(--line-3); outline:0; color:var(--ink); font-family:var(--sans); font-size:18px; font-weight:400; line-height:1.5; padding:13px 16px; transition:border-color .25s}
   .fld input:hover, .fld select:hover, .fld textarea:hover{border-color:#f2efe899}
-  .fld input:focus, .fld select:focus, .fld textarea:focus{border-color:var(--ink); outline:2px solid var(--accent); outline-offset:2px}
+  .fld input:focus, .fld select:focus, .fld textarea:focus{border-color:var(--ink); outline:2px solid var(--mark); outline-offset:2px}
   .fld.err input, .fld.err textarea{border-color:var(--accent-2)}
   .fld textarea{resize:vertical; min-height:130px}
   .fld input::placeholder, .fld textarea::placeholder{color:var(--ink-4)}
@@ -566,22 +570,22 @@
   .fld select option{background:var(--bg-3); color:var(--ink); font-family:var(--sans); font-size:16px}
   .fld .chev{position:absolute; right:18px; bottom:21px; pointer-events:none; color:var(--ink-2)}
   .row2{display:grid; gap:0 20px}
-  .topic-chip{display:inline-flex; align-items:center; gap:10px; margin-bottom:12px; padding:6px 6px 6px 14px; background:var(--accent-cell); border:1px solid #cb806466; font-size:16px; color:var(--ink-2); line-height:1.4}
+  .topic-chip{display:inline-flex; align-items:center; gap:10px; margin-bottom:12px; padding:6px 6px 6px 14px; background:var(--accent-cell); border:1px solid #d98a6966; font-size:16px; color:var(--ink-2); line-height:1.4}
   .topic-chip b{color:var(--ink); font-weight:600}
   .topic-chip[hidden]{display:none}
   .topic-chip button{display:grid; place-items:center; width:30px; height:30px; color:var(--ink-2); cursor:pointer; transition:transform .4s var(--spring), opacity .3s}
   .topic-chip button:hover{transform:rotate(90deg)}
   .topic-chip button:active{opacity:.6}
-  .topic-chip button:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+  .topic-chip button:focus-visible{outline:2px solid var(--mark); outline-offset:2px}
   @media (min-width:640px){ .row2{grid-template-columns:1fr 1fr} }
   .hint{font-size:16px; color:var(--ink-3); margin-top:10px}
   .ferr{font-size:16px; font-weight:500; color:var(--accent-text); margin-top:10px; min-height:0}
   .check{display:flex; gap:12px; align-items:flex-start; margin-top:28px; font-size:17px; color:var(--ink-2); cursor:pointer; line-height:1.5}
   .check input{appearance:none; -webkit-appearance:none; flex:none; width:26px; height:26px; margin-top:0; border:1.5px solid #f2efe899; background:#f2efe80d; display:grid; place-items:center; cursor:pointer; transition:background-color .3s, border-color .3s}
-  .check input::after{content:""; width:12px; height:12px; background:var(--bg-3); transform:scale(0); transition:transform .4s var(--spring)}
-  .check input:checked{background:var(--accent); border-color:var(--accent)}
+  .check input::after{content:""; width:12px; height:12px; background:var(--on-accent); transform:scale(0); transition:transform .4s var(--spring)}
+  .check input:checked{background:var(--accent); border-color:var(--mark)}
   .check input:checked::after{transform:scale(1)}
-  .check input:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+  .check input:focus-visible{outline:2px solid var(--mark); outline-offset:3px}
   .check a{color:var(--ink); text-decoration:underline; text-underline-offset:3px; text-decoration-color:var(--line-3)}
   .check a:hover{text-decoration-color:var(--ink)}
   .cnt{margin-top:8px; font-size:15px; color:var(--ink-4); text-align:right; font-variant-numeric:tabular-nums}
@@ -594,7 +598,7 @@
 
   /* footer */
   /* footer colours live here: background, text, lines, wordmark, logo dot */
-  .foot{--f-bg:var(--accent); --f-ink:#171513; --f-line:#17151352; --f-word:#b96f54; --f-dot:var(--ink); background:var(--f-bg); color:var(--f-ink); overflow:clip}
+  .foot{--f-bg:var(--accent); --f-ink:#fff; --f-line:#ffffff59; --f-word:#c26e4e; --f-dot:#f6cdbb; background:var(--f-bg); color:var(--f-ink); overflow:clip}
   .foot .frame{border-color:transparent}
   .foot .logo-mark{width:34px; height:34px; fill:var(--f-ink)} .foot .logo-mark circle{fill:var(--f-dot)}
   .foot-name{font-family:var(--sans); font-weight:500; font-size:20px; line-height:1.1; letter-spacing:-0.01em}
@@ -666,7 +670,7 @@
   @media (max-width:639px){
     .panel-h{flex-wrap:wrap; gap:4px 16px}
     .logos div{display:flex; align-items:center; justify-content:flex-start; gap:12px; min-height:56px; padding:12px 24px; text-align:left; color:var(--ink)}
-    .logos div::before{content:""; flex:none; width:7px; height:7px; background:var(--accent)}
+    .logos div::before{content:""; flex:none; width:7px; height:7px; background:var(--mark)}
   }
   @media (max-width:359px){ .logos div{padding-inline:20px} }
   @media (max-width:399px){ .cta-acts .btn{padding-inline:20px} }
@@ -745,7 +749,7 @@
 <div class="grain" aria-hidden="true"></div>
 
 <svg width="0" height="0" class="absolute" aria-hidden="true">
-  <symbol id="i-yes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.4 3.3 3.3L17.2 8.8" fill="none" stroke="#171513" stroke-width="2.2"/></symbol>
+  <symbol id="i-yes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.4 3.3 3.3L17.2 8.8" fill="none" stroke="var(--accent)" stroke-width="2.2"/></symbol>
   <symbol id="i-part" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 1.75a10.25 10.25 0 0 1 0 20.5z" fill="currentColor"/></symbol>
   <symbol id="i-no" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.25" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".55"/><path d="M8 12h8" stroke="currentColor" stroke-width="1.6"/></symbol>
   <symbol id="i-arr" viewBox="0 0 16 16"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
@@ -772,7 +776,7 @@
       <a href="#contact">Контакти</a>
     </nav>
     <div class="flex items-center gap-3">
-      <a href="#contact" class="btn btn-cream hidden sm:inline-flex" data-topic="">Залишити запит <svg class="arr"><use href="#i-arr"/></svg></a>
+      <a href="#contact" class="btn btn-coral hidden sm:inline-flex" data-topic="">Залишити запит <svg class="arr"><use href="#i-arr"/></svg></a>
       <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mnav"><span><span></span><span></span></span></button>
     </div>
   </div>
@@ -788,13 +792,13 @@
     <div class="label">Телефон</div>
     <a href="tel:+380000000000" class="block mt-1 text-xl">+380 (00) 000 00 00</a>
   </div>
-  <a href="#contact" class="btn btn-cream mt-6 justify-center">Обговорити проєкт <svg class="arr"><use href="#i-arr"/></svg></a>
+  <a href="#contact" class="btn btn-coral mt-6 justify-center">Обговорити проєкт <svg class="arr"><use href="#i-arr"/></svg></a>
 </nav>
 
 <main id="top">
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-img"><picture><source media="(max-width:639px)" srcset="images/hero-m.webp" type="image/webp"><img src="images/hero.jpg" alt="Сучасний житловий квартал над Дніпром у Києві" fetchpriority="high"></picture></div>
+  <div class="hero-img"><picture><source media="(max-width:639px)" srcset="images/hero-m.webp" type="image/webp"><source srcset="images/hero-l.webp 1920w, images/hero-xl.webp 3000w" sizes="max(100vw, 178vh)" type="image/webp"><img src="images/hero.jpg" alt="Сучасний житловий квартал над Дніпром у Києві" fetchpriority="high"></picture></div>
   <div class="frame">
     <div class="hero-copy">
       <h1 class="t-hero load d2">Юридичний супровід землі, будівництва та&nbsp;<em>інвестицій.</em></h1>
@@ -833,7 +837,7 @@
       </div>
       <div class="pgrid">
         <article class="pcard" data-reveal>
-          <div class="pcard-img media"><picture><source media="(max-width:639px)" srcset="images/p1-m.webp" type="image/webp"><img src="images/p1.jpg" alt="Сучасний житловий будинок на завершальному етапі будівництва" loading="lazy"></picture></div>
+          <div class="pcard-img media"><picture><source media="(max-width:639px)" srcset="images/p1-m.webp" type="image/webp"><source srcset="images/p1-l.webp" type="image/webp"><img src="images/p1.jpg" alt="Сучасний житловий будинок на завершальному етапі будівництва" loading="lazy"></picture></div>
           <div class="pcard-b">
             <p class="pcard-n">01</p>
             <h3 class="pcard-t">Будівництво та&nbsp;нерухомість</h3>
@@ -842,7 +846,7 @@
           </div>
         </article>
         <article class="pcard" data-reveal>
-          <div class="pcard-img media"><picture><source media="(max-width:639px)" srcset="images/p2-m.webp" type="image/webp"><img src="images/p2.jpg" alt="Земельні ділянки та нові будинки з висоти" loading="lazy"></picture></div>
+          <div class="pcard-img media"><picture><source media="(max-width:639px)" srcset="images/p2-m.webp" type="image/webp"><source srcset="images/p2-l.webp" type="image/webp"><img src="images/p2.jpg" alt="Земельні ділянки та нові будинки з висоти" loading="lazy"></picture></div>
           <div class="pcard-b">
             <p class="pcard-n">02</p>
             <h3 class="pcard-t">Земельне право</h3>
@@ -851,7 +855,7 @@
           </div>
         </article>
         <article class="pcard" data-reveal>
-          <div class="pcard-img media"><picture><source media="(max-width:639px)" srcset="images/p3-m.webp" type="image/webp"><img src="images/p3.jpg" alt="Світла зала засідань місцевої ради" loading="lazy"></picture></div>
+          <div class="pcard-img media"><picture><source media="(max-width:639px)" srcset="images/p3-m.webp" type="image/webp"><source srcset="images/p3-l.webp" type="image/webp"><img src="images/p3.jpg" alt="Світла зала засідань місцевої ради" loading="lazy"></picture></div>
           <div class="pcard-b">
             <p class="pcard-n">03</p>
             <h3 class="pcard-t">GR та&nbsp;взаємодія з&nbsp;громадами</h3>
@@ -860,7 +864,7 @@
           </div>
         </article>
         <article class="pcard" data-reveal>
-          <div class="pcard-img media"><picture><source media="(max-width:639px)" srcset="images/p4-m.webp" type="image/webp"><img src="images/p4.jpg" alt="Фасад сучасної будівлі суду" loading="lazy"></picture></div>
+          <div class="pcard-img media"><picture><source media="(max-width:639px)" srcset="images/p4-m.webp" type="image/webp"><source srcset="images/p4-l.webp" type="image/webp"><img src="images/p4.jpg" alt="Фасад сучасної будівлі суду" loading="lazy"></picture></div>
           <div class="pcard-b">
             <p class="pcard-n">04</p>
             <h3 class="pcard-t">Судові спори</h3>
@@ -869,7 +873,7 @@
           </div>
         </article>
         <article class="pcard" data-reveal>
-          <div class="pcard-img media"><picture><source media="(max-width:639px)" srcset="images/p5-m.webp" type="image/webp"><img src="images/p5.jpg" alt="Макет кварталу на столі переговорів" loading="lazy"></picture></div>
+          <div class="pcard-img media"><picture><source media="(max-width:639px)" srcset="images/p5-m.webp" type="image/webp"><source srcset="images/p5-l.webp" type="image/webp"><img src="images/p5.jpg" alt="Макет кварталу на столі переговорів" loading="lazy"></picture></div>
           <div class="pcard-b">
             <p class="pcard-n">05</p>
             <h3 class="pcard-t">Інвестиційні проєкти</h3>
@@ -878,7 +882,7 @@
           </div>
         </article>
         <article class="pcard" data-reveal>
-          <div class="pcard-img media"><picture><source media="(max-width:639px)" srcset="images/p6-m.webp" type="image/webp"><img src="images/p6.jpg" alt="Берег річки та сосновий ліс поблизу Києва" loading="lazy"></picture></div>
+          <div class="pcard-img media"><picture><source media="(max-width:639px)" srcset="images/p6-m.webp" type="image/webp"><source srcset="images/p6-l.webp" type="image/webp"><img src="images/p6.jpg" alt="Берег річки та сосновий ліс поблизу Києва" loading="lazy"></picture></div>
           <div class="pcard-b">
             <p class="pcard-n">06</p>
             <h3 class="pcard-t">Екологічне право</h3>
@@ -922,7 +926,7 @@
 
 <!-- BAND: geography -->
 <section class="band" aria-label="Географія роботи">
-  <div class="band-img"><picture><source media="(max-width:639px)" srcset="images/band-m.webp" type="image/webp"><img src="images/band.jpg" alt="Панорама Києва з висоти: Дніпро, мости та сучасні квартали" loading="lazy"></picture></div>
+  <div class="band-img"><picture><source media="(max-width:639px)" srcset="images/band-m.webp" type="image/webp"><source srcset="images/band-l.webp 1920w, images/band-xl.webp 3000w" sizes="max(100vw, 1600px)" type="image/webp"><img src="images/band.jpg" alt="Панорама Києва з висоти: Дніпро, мости та сучасні квартали" loading="lazy"></picture></div>
   <div class="frame in band-in">
     <p class="band-t" data-reveal>Працюємо в&nbsp;Києві <em>та&nbsp;по&nbsp;всій Україні.</em></p>
     <p class="band-s" data-reveal>Київ і&nbsp;Київська область, онлайн по&nbsp;всій країні. Українською та&nbsp;англійською.</p>
@@ -934,7 +938,7 @@
   <div class="frame">
     <div class="in py-[var(--sec)]">
       <div class="aud">
-        <div class="aud-img media" data-reveal><picture><source media="(max-width:639px)" srcset="images/aud-m.webp" type="image/webp"><img src="images/aud.jpg" alt="Двоє партнерів оглядають сучасний квартал із тераси" loading="lazy"></picture></div>
+        <div class="aud-img media" data-reveal><picture><source media="(max-width:639px)" srcset="images/aud-m.webp" type="image/webp"><source srcset="images/aud-l.webp" type="image/webp"><img src="images/aud.jpg" alt="Двоє партнерів оглядають сучасний квартал із тераси" loading="lazy"></picture></div>
         <div class="aud-b">
           <h2 class="t-2" data-reveal>Для&nbsp;тих, хто будує,<br><em>інвестує й&nbsp;володіє.</em></h2>
           <p class="lead text-[var(--ink-2)] mt-6" data-reveal>Девелопери, інвестори, фонди та&nbsp;власники землі й&nbsp;нерухомості в&nbsp;Україні.</p>
@@ -959,7 +963,7 @@
       </div>
       <div class="cases">
         <article class="case" data-reveal>
-          <div class="media"><picture><source media="(max-width:639px)" srcset="images/c1-m.webp" type="image/webp"><img src="images/c1.jpg" alt="Промисловий майданчик і вільна ділянка з висоти" loading="lazy"></picture></div>
+          <div class="media"><picture><source media="(max-width:639px)" srcset="images/c1-m.webp" type="image/webp"><source srcset="images/c1-l.webp" type="image/webp"><img src="images/c1.jpg" alt="Промисловий майданчик і вільна ділянка з висоти" loading="lazy"></picture></div>
           <div class="case-b">
             <h3>Перевірка промислового майданчика до&nbsp;купівлі</h3>
             <p class="d">4,5&nbsp;га під&nbsp;житлову забудову: виявили промислове призначення землі та&nbsp;санітарно-захисну&nbsp;зону.</p>
@@ -967,7 +971,7 @@
           </div>
         </article>
         <article class="case" data-reveal>
-          <div class="media"><picture><source media="(max-width:639px)" srcset="images/c2-m.webp" type="image/webp"><img src="images/c2.jpg" alt="Оновлена цегляна будівля підприємства біля дороги" loading="lazy"></picture></div>
+          <div class="media"><picture><source media="(max-width:639px)" srcset="images/c2-m.webp" type="image/webp"><source srcset="images/c2-l.webp" type="image/webp"><img src="images/c2.jpg" alt="Оновлена цегляна будівля підприємства біля дороги" loading="lazy"></picture></div>
           <div class="case-b">
             <h3>Реконструкція підприємства попри червоні лінії</h3>
             <p class="d">Запроєктована магістраль перетинала ділянку. Разом із&nbsp;проєктувальниками довели помилку в&nbsp;даних.</p>
@@ -975,7 +979,7 @@
           </div>
         </article>
         <article class="case" data-reveal>
-          <div class="media"><picture><source media="(max-width:639px)" srcset="images/c3-m.webp" type="image/webp"><img src="images/c3.jpg" alt="Новий міський квартал із зеленим двором" loading="lazy"></picture></div>
+          <div class="media"><picture><source media="(max-width:639px)" srcset="images/c3-m.webp" type="image/webp"><source srcset="images/c3-l.webp" type="image/webp"><img src="images/c3.jpg" alt="Новий міський квартал із зеленим двором" loading="lazy"></picture></div>
           <div class="case-b">
             <h3>Консолідація ділянок для&nbsp;редевелопменту</h3>
             <p class="d">Перевірили права продавців і&nbsp;домовилися з&nbsp;усіма власниками та&nbsp;кооперативами.</p>
@@ -983,7 +987,7 @@
           </div>
         </article>
         <article class="case" data-reveal>
-          <div class="media"><picture><source media="(max-width:639px)" srcset="images/c4-m.webp" type="image/webp"><img src="images/c4.jpg" alt="Земельна ділянка біля соснового лісу" loading="lazy"></picture></div>
+          <div class="media"><picture><source media="(max-width:639px)" srcset="images/c4-m.webp" type="image/webp"><source srcset="images/c4-l.webp" type="image/webp"><img src="images/c4.jpg" alt="Земельна ділянка біля соснового лісу" loading="lazy"></picture></div>
           <div class="case-b">
             <h3>Захист права власності на&nbsp;землю</h3>
             <p class="d">Прокуратура вимагала витребувати 1,8&nbsp;га. Ми&nbsp;довели добросовісність набуття.</p>
@@ -1066,9 +1070,9 @@
     </div>
     <div class="in pb-[var(--sec)]">
       <div class="tgrid">
-        <figure class="tst" data-reveal><div class="tst-h"><span class="ava"><picture><source media="(max-width:639px)" srcset="images/r1-m.webp" type="image/webp"><img src="images/r1.jpg" width="600" height="600" alt="Новий житловий будинок" loading="lazy"></picture></span><figcaption><div class="tst-n">Девелопер</div><div class="tst-r">Житловий комплекс, Київ</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>До&nbsp;угоди ми знали всі ризики ділянки й&nbsp;мали аргументи, щоб&nbsp;переглянути ціну.</p></figure>
-        <figure class="tst" data-reveal><div class="tst-h"><span class="ava"><picture><source media="(max-width:639px)" srcset="images/r2-m.webp" type="image/webp"><img src="images/r2.jpg" width="600" height="600" alt="Скляний фасад бізнес-центру" loading="lazy"></picture></span><figcaption><div class="tst-n">Іноземний інвестор</div><div class="tst-r">Інвестиційний фонд</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>Усе пояснили англійською й&nbsp;без&nbsp;зайвої юридичної мови. Зрозумілий план входу в&nbsp;проєкт.</p></figure>
-        <figure class="tst" data-reveal><div class="tst-h"><span class="ava"><picture><source media="(max-width:639px)" srcset="images/r3-m.webp" type="image/webp"><img src="images/r3.jpg" width="600" height="600" alt="Щойно завершена будівля з теракотовим фасадом" loading="lazy"></picture></span><figcaption><div class="tst-n">Генеральний підрядник</div><div class="tst-r">Зупинене будівництво</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>Знайшли причину зупинки та&nbsp;дали чітку черговість дій. Роботи відновили.</p></figure>
+        <figure class="tst" data-reveal><div class="tst-h"><span class="ava"><picture><source media="(max-width:639px)" srcset="images/r1-m.webp" type="image/webp"><source srcset="images/r1-l.webp" type="image/webp"><img src="images/r1.jpg" width="320" height="320" alt="Новий житловий будинок" loading="lazy"></picture></span><figcaption><div class="tst-n">Девелопер</div><div class="tst-r">Житловий комплекс, Київ</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>До&nbsp;угоди ми знали всі ризики ділянки й&nbsp;мали аргументи, щоб&nbsp;переглянути ціну.</p></figure>
+        <figure class="tst" data-reveal><div class="tst-h"><span class="ava"><picture><source media="(max-width:639px)" srcset="images/r2-m.webp" type="image/webp"><source srcset="images/r2-l.webp" type="image/webp"><img src="images/r2.jpg" width="320" height="320" alt="Скляний фасад бізнес-центру" loading="lazy"></picture></span><figcaption><div class="tst-n">Іноземний інвестор</div><div class="tst-r">Інвестиційний фонд</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>Усе пояснили англійською й&nbsp;без&nbsp;зайвої юридичної мови. Зрозумілий план входу в&nbsp;проєкт.</p></figure>
+        <figure class="tst" data-reveal><div class="tst-h"><span class="ava"><picture><source media="(max-width:639px)" srcset="images/r3-m.webp" type="image/webp"><source srcset="images/r3-l.webp" type="image/webp"><img src="images/r3.jpg" width="320" height="320" alt="Щойно завершена будівля з теракотовим фасадом" loading="lazy"></picture></span><figcaption><div class="tst-n">Генеральний підрядник</div><div class="tst-r">Зупинене будівництво</div></figcaption></div><div class="stars" aria-label="5 з 5"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></div><p>Знайшли причину зупинки та&nbsp;дали чітку черговість дій. Роботи відновили.</p></figure>
       </div>
     </div>
   </div>
@@ -1088,7 +1092,7 @@
         </div>
         <div class="panel" data-reveal>
           <div class="panel-h"><p class="label">Партнер</p><p class="text-[15px] muted">Реалізація проєктів</p></div>
-          <div class="ugp-img media"><picture><source media="(max-width:639px)" srcset="images/ugp-m.webp" type="image/webp"><img src="images/ugp.jpg" alt="Світла переговорна з видом на місто" loading="lazy"></picture></div>
+          <div class="ugp-img media"><picture><source media="(max-width:639px)" srcset="images/ugp-m.webp" type="image/webp"><source srcset="images/ugp-l.webp" type="image/webp"><img src="images/ugp.jpg" alt="Світла переговорна з видом на місто" loading="lazy"></picture></div>
           <div class="ugp">
             <p class="ugp-n">Ukraine Gateway Partners</p>
             <p class="body text-[16px]">Реалізація інвестиційних проєктів: партнери, проєктування, підрядники, бюджет і&nbsp;строки. Юридична частина за&nbsp;нами.</p>
@@ -1108,7 +1112,7 @@
         <h2 class="t-2" data-reveal>Часті <em>запитання.</em></h2>
         <p class="body mt-6 max-w-[380px]">Не&nbsp;знайшли відповіді? Поставте запитання у&nbsp;формі.</p>
         <a href="#contact" class="lnk mt-4" data-topic="">Поставити запитання <svg class="arr"><use href="#i-arr"/></svg></a>
-        <div class="faq-img media" data-reveal><picture><source media="(max-width:639px)" srcset="images/faq-m.webp" type="image/webp"><img src="images/faq.jpg" alt="План ділянки та тека з документами на столі" loading="lazy"></picture></div>
+        <div class="faq-img media" data-reveal><picture><source media="(max-width:639px)" srcset="images/faq-m.webp" type="image/webp"><source srcset="images/faq-l.webp" type="image/webp"><img src="images/faq.jpg" alt="План ділянки та тека з документами на столі" loading="lazy"></picture></div>
       </div>
       <div class="fgroup">
           <details name="faq"><summary>Як перевірити земельну ділянку перед&nbsp;купівлею?<span class="pm"></span></summary><p class="ans">Перевіряємо історію прав, обтяження, судові спори та&nbsp;містобудівні обмеження. Для&nbsp;старту достатньо кадастрового номера або&nbsp;адреси.</p></details>
@@ -1129,7 +1133,7 @@
       <div class="ct-sticky">
         <h2 class="t-2" data-reveal>Розкажіть нам <em>про&nbsp;ваш проєкт.</em></h2>
         <p class="lead mt-8 max-w-[470px]">Опишіть завдання, і&nbsp;ми&nbsp;зв’яжемося, щоб&nbsp;погодити наступний крок.</p>
-        <div class="ct-img media"><img src="images/contact.jpg" alt="Світла приймальня сучасного офісу" loading="lazy"></div>
+        <div class="ct-img media"><picture><source srcset="images/contact-l.webp" type="image/webp"><img src="images/contact.jpg" alt="Світла приймальня сучасного офісу" loading="lazy"></picture></div>
       </div>
     </div>
     <div class="ct-r">
@@ -1148,7 +1152,7 @@
         <label class="check"><input type="checkbox" id="consent" name="consent" required aria-describedby="consent-err"><span>Погоджуюся з&nbsp;<a href="#">політикою конфіденційності</a> та&nbsp;обробкою персональних даних.</span></label>
         <p class="ferr" id="consent-err" hidden>Потрібна ваша згода.</p>
         <p class="ferr" id="send-err" role="alert" hidden>Не&nbsp;вдалося надіслати запит. Перевірте з’єднання та&nbsp;спробуйте ще&nbsp;раз.</p>
-        <button type="submit" class="btn btn-cream mt-8" id="submit"><span class="btn-l">Надіслати запит</span> <svg class="arr"><use href="#i-arr"/></svg></button>
+        <button type="submit" class="btn btn-coral mt-8" id="submit"><span class="btn-l">Надіслати запит</span> <svg class="arr"><use href="#i-arr"/></svg></button>
         <p class="hint mt-5 max-w-[560px]">Надсилання форми не&nbsp;створює договірних відносин.</p>
       </form>
       <div class="ok" id="ok" role="status" aria-live="polite">
@@ -1193,7 +1197,7 @@
 
 <div class="mbar" id="fab" aria-label="Швидкий зв’язок">
   <a href="tel:+380000000000" class="btn btn-line">Зателефонувати</a>
-  <a href="#contact" class="btn btn-cream" data-topic="">Написати нам</a>
+  <a href="#contact" class="btn btn-coral" data-topic="">Написати нам</a>
 </div>
 
 <script>
@@ -1207,6 +1211,7 @@
   addEventListener('scroll', () => {
     const y = scrollY;
     const ct = document.getElementById('contact');
+    hdr.classList.toggle('is-past', y > innerHeight * .8);
     fab.classList.toggle('is-on', y > innerHeight * .9 && y + innerHeight < ct.offsetTop + 200);
     lastY = y;
   }, { passive: true });
