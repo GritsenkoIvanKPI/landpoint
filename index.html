@@ -362,12 +362,18 @@
 
   /* cases */
   /* military and veterans */
-  .vet{display:grid; gap:24px 64px; padding-left:clamp(20px, 3vw, 40px); border-left:2px solid var(--mark)}
-  @media (min-width:1024px){ .vet{grid-template-columns:1.1fr 1fr} }
-  .vet-b{display:flex; flex-direction:column; align-items:flex-start; gap:16px}
-  .vet-b .lead{color:var(--ink-2)}
-  .vet-b .btn{margin-top:12px}
-  @media (max-width:639px){ .vet-b .btn{width:100%; justify-content:center} }
+  .vet{display:grid; grid-template-columns:minmax(0,1fr); gap:clamp(32px, 4vw, 48px) 80px; align-items:start}
+  @media (min-width:1024px){ .vet{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)} }
+  .vet-h .lead{margin-top:clamp(20px, 2vw, 28px); color:var(--ink); max-width:520px}
+  .vet-s{margin-top:12px; max-width:520px; font-size:16px; line-height:1.7; color:var(--ink-3)}
+  .vet-h .btn{margin-top:clamp(28px, 3vw, 36px)}
+  .vet-note{margin-top:14px; font-size:15px; color:var(--ink-3)}
+  .vet-l{border-top:1px solid var(--line)}
+  .vet-l li{display:grid; grid-template-columns:44px minmax(0,1fr); gap:16px; padding:clamp(20px, 2vw, 26px) 0; border-bottom:1px solid var(--line)}
+  .vet-n{font-family:var(--serif); font-size:24px; line-height:1.1; color:var(--mark); font-variant-numeric:lining-nums}
+  .vet-l h3{font-size:clamp(18px, 1.4vw, 20px); font-weight:600; line-height:1.35; color:var(--ink); text-wrap:balance}
+  .vet-l p{margin-top:6px; font-size:16px; line-height:1.6; color:var(--ink-2); text-wrap:pretty}
+  @media (max-width:639px){ .vet-h .btn{width:100%; justify-content:center} .vet-s{display:none} .vet-l li{grid-template-columns:36px minmax(0,1fr); gap:12px} }
   .cases{display:grid; gap:16px; margin-top:clamp(40px, 4vw, 60px)}
   @media (min-width:768px){ .cases{grid-template-columns:repeat(2,minmax(0,1fr))} }
   .case{background:var(--bg-3); border:1px solid var(--line); display:flex; flex-direction:column}
@@ -979,12 +985,18 @@
   <div class="frame">
     <div class="in py-[var(--sec)]">
       <div class="vet">
-        <h2 class="t-2" data-reveal>Військовим <em>і&nbsp;ветеранам</em></h2>
-        <div class="vet-b" data-reveal>
-          <p class="lead">Консультуємо військових, ветеранів та&nbsp;їхні родини, зокрема родини загиблих захисників і&nbsp;захисниць, з&nbsp;питань нерухомості та&nbsp;землі.</p>
-          <p class="lead">Допомагаємо розібратися з&nbsp;документами, оцінити ризики та&nbsp;визначити подальші кроки.</p>
+        <div class="vet-h" data-reveal>
+          <h2 class="t-2">Військовим <em>і&nbsp;ветеранам</em></h2>
+          <p class="lead">Ви захищаєте країну. Ми&nbsp;допоможемо захистити ваші права на&nbsp;житло й&nbsp;землю.</p>
+          <p class="vet-s">Консультуємо військових, ветеранів та&nbsp;їхні родини, зокрема родини загиблих захисників і&nbsp;захисниць.</p>
           <a href="#contact" class="btn btn-coral" data-topic="Військовим і ветеранам">Залишити запит <svg class="arr"><use href="#i-arr"/></svg></a>
+          <p class="vet-note">Консультуємо онлайн, якщо ви на&nbsp;службі.</p>
         </div>
+        <ul class="vet-l" data-reveal>
+          <li><span class="vet-n">01</span><div><h3>Документи на&nbsp;житло й&nbsp;землю</h3><p>Перевіримо право власності, договори та&nbsp;записи в&nbsp;реєстрах.</p></div></li>
+          <li><span class="vet-n">02</span><div><h3>Спадщина для&nbsp;родин загиблих</h3><p>Пояснимо, як&nbsp;оформити нерухомість і&nbsp;землю та&nbsp;які документи потрібні.</p></div></li>
+          <li><span class="vet-n">03</span><div><h3>Купівля, продаж, оренда</h3><p>Оцінимо ризики угоди до&nbsp;підписання, щоб ви&nbsp;не&nbsp;втратили гроші чи&nbsp;майно.</p></div></li>
+        </ul>
       </div>
     </div>
   </div>
