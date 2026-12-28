@@ -465,6 +465,9 @@
   @media (max-width:479px){ .clients{grid-template-columns:minmax(0,1fr)} }
   .clients li{display:flex}
   .cl{position:relative; isolation:isolate; flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; min-height:clamp(120px, 11vw, 160px); padding:24px 20px; text-align:center; border-right:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .cl-logo{display:block; max-width:78%; height:auto; filter:brightness(0) invert(1); opacity:.84; transition:opacity .35s var(--ease)}
+  a.cl:hover .cl-logo{opacity:1}
+  .cl-logo-em{opacity:1}
   .cl-n{font-size:clamp(18px, 1.5vw, 22px); font-weight:600; line-height:1.3; letter-spacing:.005em; color:var(--ink); text-wrap:balance}
   .cl-u{display:inline-flex; align-items:center; gap:6px; font-size:15px; color:var(--ink-3); transition:color .3s}
   .cl-u .arr{width:12px; height:12px; transition:transform .5s var(--spring)}
@@ -1071,10 +1074,10 @@
     <div class="in py-[var(--sec)]">
       <h2 class="t-2" data-reveal>Клієнти та&nbsp;<em>партнери</em></h2>
       <ul class="clients" data-reveal>
-        <li><a class="cl" href="https://ugpua.com/" target="_blank" rel="noopener"><span class="cl-n">Ukraine Gateway Partners</span><span class="cl-u">ugpua.com <svg class="arr" aria-hidden="true"><use href="#i-ne"/></svg></span></a></li>
-        <li><a class="cl" href="https://veritess.com/" target="_blank" rel="noopener"><span class="cl-n">VERITESS</span><span class="cl-u">veritess.com <svg class="arr" aria-hidden="true"><use href="#i-ne"/></svg></span></a></li>
-        <li><a class="cl" href="https://www.cyberion.ua/" target="_blank" rel="noopener"><span class="cl-n">CYBERION</span><span class="cl-u">cyberion.ua <svg class="arr" aria-hidden="true"><use href="#i-ne"/></svg></span></a></li>
-        <li><a class="cl" href="https://www.hromada-zahysnykiv.com/" target="_blank" rel="noopener"><span class="cl-n">ГО «Громада захисників»</span><span class="cl-u">hromada-zahysnykiv.com <svg class="arr" aria-hidden="true"><use href="#i-ne"/></svg></span></a></li>
+        <li><a class="cl" href="https://ugpua.com/" target="_blank" rel="noopener"><img class="cl-logo" src="images/logos/ugp.svg" width="195" height="30" alt="Ukraine Gateway Partners" loading="lazy" decoding="async"><span class="cl-u">ugpua.com <svg class="arr" aria-hidden="true"><use href="#i-ne"/></svg></span></a></li>
+        <li><a class="cl" href="https://veritess.com/" target="_blank" rel="noopener"><img class="cl-logo" src="images/logos/veritess.svg" width="162" height="34" alt="VERITESS" loading="lazy" decoding="async"><span class="cl-u">veritess.com <svg class="arr" aria-hidden="true"><use href="#i-ne"/></svg></span></a></li>
+        <li><a class="cl" href="https://www.cyberion.ua/" target="_blank" rel="noopener"><img class="cl-logo" src="images/logos/cyberion.svg" width="179" height="30" alt="CYBERION" loading="lazy" decoding="async"><span class="cl-u">cyberion.ua <svg class="arr" aria-hidden="true"><use href="#i-ne"/></svg></span></a></li>
+        <li><a class="cl" href="https://www.hromada-zahysnykiv.com/" target="_blank" rel="noopener"><img class="cl-logo cl-logo-em" src="images/logos/hromada.webp" width="109" height="88" alt="ГО «Громада захисників»" loading="lazy" decoding="async"><span class="cl-u">hromada-zahysnykiv.com <svg class="arr" aria-hidden="true"><use href="#i-ne"/></svg></span></a></li>
         <li><div class="cl"><span class="cl-n">ТОВ «РЕМБУД-2»</span></div></li>
         <li><div class="cl"><span class="cl-n">ТОВ «Сервіс Солюшнз»</span></div></li>
       </ul>
