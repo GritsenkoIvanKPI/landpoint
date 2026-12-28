@@ -117,7 +117,8 @@
   .nav a:hover::after, .nav a.is-active::after{transform:scaleX(1)}
   .nav a.is-active{color:var(--ink)}
   .nav a:active{opacity:.6}
-  @media (min-width:1100px){ .nav{display:flex} }
+  @media (min-width:1280px){ .nav{display:flex} }
+  @media (max-width:1439px){ .nav{gap:22px} }
   .burger{width:44px; height:44px; display:grid; place-items:center; border:1px solid var(--line-2)}
   .burger > span{display:block; width:18px; height:8px}
   .burger > span > span{display:block; height:1px; background:var(--ink); transition:transform .5s var(--spring)}
@@ -126,7 +127,7 @@
   .burger[aria-expanded="true"] > span > span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
   .burger:focus-visible{outline:2px solid var(--mark); outline-offset:3px}
   .burger:active{transform:scale(.95)}
-  @media (min-width:1100px){ .burger{display:none} }
+  @media (min-width:1280px){ .burger{display:none} }
   .mnav{position:fixed; inset:84px 0 0 0; z-index:49; background:var(--bg-hero); padding:32px 24px calc(32px + env(safe-area-inset-bottom)); display:flex; flex-direction:column; gap:6px; overflow-y:auto; overscroll-behavior:contain; opacity:0; transform:translateY(-12px); pointer-events:none; transition:opacity .4s var(--ease), transform .6s var(--ease)}
   .mnav.is-open{opacity:1; transform:none; pointer-events:auto}
   .mnav a.m{font-family:var(--sans); font-weight:400; font-size:26px; line-height:1.4; letter-spacing:-0.01em; color:var(--ink); border-bottom:1px solid var(--line); padding:10px 0}
@@ -749,6 +750,7 @@
       <a href="#practices">Практики</a>
       <a href="#clients">Для&nbsp;кого</a>
       <a href="#cases">Кейси</a>
+      <a href="#veterans">Військовим і&nbsp;ветеранам</a>
       <a href="#process">Як працюємо</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Контакти</a>
@@ -763,6 +765,7 @@
   <a class="m" href="#practices">Практики</a>
   <a class="m" href="#clients">Для&nbsp;кого</a>
   <a class="m" href="#cases">Кейси</a>
+  <a class="m" href="#veterans">Військовим і&nbsp;ветеранам</a>
   <a class="m" href="#process">Як працюємо</a>
   <a class="m" href="#faq">FAQ</a>
   <a class="m" href="#contact">Контакти</a>
@@ -1176,7 +1179,7 @@
         <a href="#" class="ico" aria-label="WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
         </div>
       </div>
-      <div class="fcol"><h4>Навігація</h4><ul><li><a href="#practices">Практики</a></li><li><a href="#clients">Для&nbsp;кого</a></li><li><a href="#cases">Кейси</a></li><li><a href="#process">Як працюємо</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Контакти</a></li></ul></div>
+      <div class="fcol"><h4>Навігація</h4><ul><li><a href="#practices">Практики</a></li><li><a href="#clients">Для&nbsp;кого</a></li><li><a href="#cases">Кейси</a></li><li><a href="#veterans">Військовим і&nbsp;ветеранам</a></li><li><a href="#process">Як працюємо</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Контакти</a></li></ul></div>
       <div class="fcol"><h4>Практики</h4><ul><li><a href="#practices">Будівництво та&nbsp;нерухомість</a></li><li><a href="#practices">Земельне право</a></li><li><a href="#practices">GR та&nbsp;громади</a></li><li><a href="#practices">Судові спори</a></li><li><a href="#practices">Інвестиційні проєкти</a></li><li><a href="#practices">Екологічне право</a></li></ul></div>
       <div class="fcol fcol-c"><h4>Контакти</h4><ul><li><a href="tel:+380000000000">+380 (00) 000 00 00</a></li><li><a href="mailto:hello@landpoint.legal">hello@landpoint.legal</a></li><li>Київ · онлайн по&nbsp;всій Україні</li></ul></div>
     </div>
@@ -1257,7 +1260,7 @@
     if (!e.isIntersecting) return;
     nav.forEach(a => a.classList.toggle('is-active',  a.getAttribute('href') === '#' + e.target.id));
   }), { rootMargin: '-50% 0px -50% 0px' });
-  ['practices','clients','cases','process','faq','contact'].forEach(id => secSpy.observe($('#' + id)));
+  ['practices','clients','cases','veterans','process','faq','contact'].forEach(id => secSpy.observe($('#' + id)));
   secSpy.observe($('.hero')); $('.hero').id = 'top-hero';
   addEventListener('scroll', () => { if (scrollY < innerHeight * .5) nav.forEach(a => a.classList.remove('is-active')); }, { passive: true });
 
